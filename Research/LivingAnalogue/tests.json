@@ -77,22 +77,22 @@
     "name": "Monthly planetary evolution shares the exact resource ledger",
     "observed": {
       "day": 30,
-      "total": 765229,
-      "births": 53723,
-      "deaths": 288499,
-      "foodConsumed": 1576867.055846947,
-      "verticalMoves": 6138,
-      "migrations": 13251,
-      "sunk": 50761.58302418098,
-      "resourceError": 1.043081283569336e-7
+      "total": 636622,
+      "births": 11696,
+      "deaths": 375079,
+      "foodConsumed": 4044964.5173329115,
+      "verticalMoves": 6593,
+      "migrations": 10691,
+      "sunk": 491914.69649201503,
+      "resourceError": -1.1362135410308838e-7
     }
   },
   {
     "name": "Checkpoint resume deterministic with climate intervention",
     "observed": {
       "day": 60,
-      "total": 611141,
-      "resourceError": 9.639188647270203e-8
+      "total": 450979,
+      "resourceError": 2.7194619178771973e-7
     }
   },
   {
@@ -117,11 +117,53 @@
   {
     "name": "Mortality ledger reconciles and incompatible ecology checkpoint is rejected",
     "observed": {
-      "natural": 43046,
-      "physiology": 162016,
-      "starvation": 240753,
-      "predation": 44090,
+      "natural": 39907,
+      "physiology": 151646,
+      "starvation": 347204,
+      "predation": 43588,
       "local": 1
+    }
+  },
+  {
+    "name": "Miami model units and bounds",
+    "observed": {
+      "warmWet": 2204.9797646107236,
+      "coolWet": 982.1789487967187
+    }
+  },
+  {
+    "name": "Sample-area scaling and missing climate guard",
+    "observed": {
+      "smallMJ": 29.237707988489593,
+      "largeMJ": 292.3770798848959
+    }
+  },
+  {
+    "name": "Births require available food energy and body mass ledger reconciles",
+    "observed": {
+      "observed": 18061738.817209996,
+      "expected": 18061738.817209676,
+      "error": 3.203749656677246e-7,
+      "bodyError": -7.729977369308472e-8,
+      "bodyMJ": 2407890.3720044345,
+      "stockMJ": 15653848.445205562,
+      "sinkMJ": 13556617.387183176,
+      "biomassKg": 481578.0744008869
+    }
+  },
+  {
+    "name": "Local MJ consumption transfers exactly once into the planetary energy ledger",
+    "observed": {
+      "consumedMJ": 0.008757920935750008,
+      "energyResidualMJ": 3.166496753692627e-7
+    }
+  },
+  {
+    "name": "Empty ecosystem cannot create secondary energy independently of primary producers",
+    "observed": {
+      "inputMJ": 5512780.188034334,
+      "secondaryMJ": 496150.2169230975,
+      "energyResidualMJ": -4.284083843231201e-8
     }
   }
 ]
