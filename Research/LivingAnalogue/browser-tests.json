@@ -1,12 +1,13 @@
 {
-  "direct_launch_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Earth-Rogue-Origins-Physiological-Ecology.html",
+  "direct_launch_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Earth-Rogue-Origins-Life-Cycles.html",
   "launch": "set_content",
   "founders": true,
   "resident_observation": true,
   "introduce_deep": true,
   "return_survivors": true,
-  "day30": "648,484",
-  "resource_audit": -2.0489096641540527e-07,
+  "day30": "702,032",
+  "resource_audit": -1.6391277313232422e-07,
+  "newborn_stage_observation": true,
   "checkpoint_restore": true,
   "unresolved_age_guard": true,
   "uncaught_errors": []
