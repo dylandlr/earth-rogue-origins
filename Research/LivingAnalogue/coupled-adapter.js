@@ -57,7 +57,7 @@ function founders(M,W,E,p,plans,catalog,{count=1000000,mode='specialized'}={}){
    const {e,d}=cells[i];if(!e)continue;const r=E.ranges(plan,e);if(!r)continue;
    const z=clamp(h.medium==='water'?-h.preferredDepth:e.ground+h.preferredAGL,r[0],r[1]),l=W.layer(z,plan,e),b=W.bounds(l,e);if(!b||Math.max(r[0],b[0])>Math.min(r[1],b[1]))continue;
    const aff=catalog[f]?.affinity;const compatible=!aff||aff.includes(d.patch)||(d.medium==='sea'&&d.coast&&d.patch===4&&aff.includes(5));
-   const thermal=Math.exp(-((d.temp-18)**2)/650);const weight=mode==='random'?1:(compatible?1:.08)*(.08+d.producer)*(.15+thermal)*Math.max(.03,Math.cos(d.lat*Math.PI/180));
+   const thermal=mode==='random'?1:W.physiology?((W.physiology(f,l,e,0)?.fit??0)+(W.physiology(f,l,e,1)?.fit??0))/2:Math.exp(-((d.temp-18)**2)/650);const weight=mode==='random'?1:(compatible?1:.08)*(.08+d.producer)*(.15+thermal)*Math.max(.03,Math.cos(d.lat*Math.PI/180));
    candidates.push({i,l,weight});
   }
   if(candidates.length){let total=0;for(const a of candidates){total+=a.weight;a.cumulative=total;}eligible.push({f,candidates,total});}else excluded.push(plan.id);
