@@ -1,0 +1,38 @@
+{
+  "status": "execution time limit reached; three complete configurations and one partial configuration",
+  "completeSeed": 42,
+  "partialRows": [
+    {
+      "seed": 43,
+      "mode": "v5 instant adults / 1 ha",
+      "day": 30,
+      "total": 638795,
+      "richness": 1104,
+      "births": 11346,
+      "deaths": 372551,
+      "causes": {
+        "natural": 24171,
+        "physiology": 87490,
+        "starvation": 234081
+      },
+      "physiologyCauses": {
+        "temperature": 86218,
+        "oxygen": 1272,
+        "pressure": 0,
+        "other": 0
+      },
+      "predation": 26809,
+      "biomassKg": 850289.520021587,
+      "stages": [
+        638795,
+        0,
+        0
+      ],
+      "developed": 0,
+      "maturations": 0,
+      "growthMJ": 0,
+      "birthMJ": 7165.768520236557,
+      "energyResidualMJ": 1.7136335372924805e-07
+    }
+  ]
+}
