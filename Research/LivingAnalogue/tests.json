@@ -1,0 +1,105 @@
+[
+  {
+    "name": "All supported source ages; missing data never made habitable",
+    "observed": {
+      "sourceAges": 111,
+      "usableAges": 98,
+      "zeroUsableAges": [
+        535,
+        525,
+        515,
+        505,
+        495,
+        485,
+        475,
+        465,
+        455,
+        390.5,
+        390,
+        385.2,
+        385
+      ],
+      "min": 0
+    }
+  },
+  {
+    "name": "Source pairing, deterministic mapping and seed variation",
+    "observed": {
+      "usable": 2418,
+      "unresolved": 174,
+      "distinctSourceCells": 2176
+    }
+  },
+  {
+    "name": "One million habitat-compatible founders across the full design catalog",
+    "observed": {
+      "total": 1000000,
+      "designs": 1104,
+      "eligible": 1104,
+      "excluded": [],
+      "cohorts": 48690,
+      "layers": [
+        40770,
+        172140,
+        285390,
+        0,
+        202429,
+        9425,
+        10559,
+        6751,
+        0,
+        272536,
+        0
+      ]
+    }
+  },
+  {
+    "name": "Empty world and invalid sparse record guard",
+    "observed": true
+  },
+  {
+    "name": "Reserve a live resident from a generated deep-water cell",
+    "observed": {
+      "site": 13,
+      "design": "ero-067-06",
+      "total": 1000000
+    }
+  },
+  {
+    "name": "Deep-sea introduction and observation death reconcile exactly once",
+    "observed": {
+      "total": 1000004,
+      "introduced": 5,
+      "localDeaths": 1
+    }
+  },
+  {
+    "name": "Monthly planetary evolution shares the exact resource ledger",
+    "observed": {
+      "day": 30,
+      "total": 666316,
+      "births": 31716,
+      "deaths": 365405,
+      "foodConsumed": 303694.38995618146,
+      "verticalMoves": 9348,
+      "migrations": 11487,
+      "sunk": 50761.58302418098,
+      "resourceError": 1.6670674085617065e-7
+    }
+  },
+  {
+    "name": "Checkpoint resume deterministic with climate intervention",
+    "observed": {
+      "day": 60,
+      "total": 498662,
+      "resourceError": 9.313225746154785e-8
+    }
+  },
+  {
+    "name": "Alternative climate conditions change modeled ecology",
+    "observed": {
+      "controlCapacity": 773.312162814057,
+      "interventionCapacity": 710.2071456247645
+    }
+  }
+]
