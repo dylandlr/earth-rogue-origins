@@ -77,22 +77,22 @@
     "name": "Monthly planetary evolution shares the exact resource ledger",
     "observed": {
       "day": 30,
-      "total": 666316,
-      "births": 31716,
-      "deaths": 365405,
-      "foodConsumed": 303694.38995618146,
-      "verticalMoves": 9348,
-      "migrations": 11487,
+      "total": 765229,
+      "births": 53723,
+      "deaths": 288499,
+      "foodConsumed": 1576867.055846947,
+      "verticalMoves": 6138,
+      "migrations": 13251,
       "sunk": 50761.58302418098,
-      "resourceError": 1.6670674085617065e-7
+      "resourceError": 1.043081283569336e-7
     }
   },
   {
     "name": "Checkpoint resume deterministic with climate intervention",
     "observed": {
       "day": 60,
-      "total": 498662,
-      "resourceError": 9.313225746154785e-8
+      "total": 611141,
+      "resourceError": 9.639188647270203e-8
     }
   },
   {
@@ -100,6 +100,28 @@
     "observed": {
       "controlCapacity": 773.312162814057,
       "interventionCapacity": 710.2071456247645
+    }
+  },
+  {
+    "name": "Trait provenance and allometric food demand",
+    "observed": {
+      "legacy 0.1 kg scenario placeholder": 104,
+      "reference-derived model mass": 500,
+      "ellipsoid volume × 1000 kg/m³ (proxy)": 500
+    }
+  },
+  {
+    "name": "Aerial foraging and surface/bottom boundaries",
+    "observed": true
+  },
+  {
+    "name": "Mortality ledger reconciles and incompatible ecology checkpoint is rejected",
+    "observed": {
+      "natural": 43046,
+      "physiology": 162016,
+      "starvation": 240753,
+      "predation": 44090,
+      "local": 1
     }
   }
 ]
