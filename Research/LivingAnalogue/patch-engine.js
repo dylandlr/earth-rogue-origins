@@ -1,0 +1,6 @@
+/* Apply a deliberately small change to the existing CoupledWorld engine. */
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory;else root.patchCoupledEngine=factory;})(globalThis,function patchCoupledEngine(source){
+ const before='const dense=census.cohorts();for(let c=0;c<N;c++){const ce=env(p,c);initializeResources(s,p,c,ce);for(let f=0;f<legacy;f++){let l=preferred(f,ce.e);for(let g=0;g<2;g++){const n=dense[(c*legacy+f)*2+g];if(n)add(s.cohorts,key(c,f,g,l),n);}}}';
+ const after='if(census.sparse){const ee=Array.from({length:N},(_,c)=>env(p,c));for(let c=0;c<N;c++)initializeResources(s,p,c,ee[c]);for(const [c,f,g,l,n] of census.sparse){if(![c,f,g,l,n].every(Number.isSafeInteger)||c<0||c>=N||f<0||f>=S||g<0||g>1||l<0||l>=K||n<=0||!feasible(f,l,ee[c].e))throw Error("Invalid sparse founder record");add(s.cohorts,key(c,f,g,l),n);}}else{'+before+'}';
+ if(source.split(before).length!==2)throw Error('Unsupported coupled engine revision');const guard='if(census.ageMa!==p.ageMa||!census.placed)';if(source.split(guard).length!==2)throw Error('Unsupported founder guard');return source.replace(before,after).replace(guard,'if(census.ageMa!==p.ageMa||(!census.sparse&&!census.placed)||!Number.isSafeInteger(census.placed)||census.placed<0)');
+});
