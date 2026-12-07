@@ -1,0 +1,12 @@
+{
+  "dorsalAssetsByteIdentical": 104,
+  "authoredLateralAssetsByteIdentical": 67,
+  "refinedReferenceLateral": 37,
+  "newElevated": 37,
+  "rasterAssetsDecoded": 245,
+  "proceduralSVGsParsed": 2000,
+  "proceduralRasterSample": 78,
+  "bodyPlanTypes": 13,
+  "environmentAndPlanDataUnchanged": true,
+  "browserFullCatalogueDecode": "Timed out; separate normal habitat browser test passed."
+}
