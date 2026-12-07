@@ -1,21 +1,21 @@
-# Earth: Rogue Origins — Energy Ecology (v4)
+# Earth: Rogue Origins — Physiological Ecology (v5)
 
-This browser research runtime extends LivingAnalogue v3 (Ecological Ledger) with a dimensioned, deliberately provisional ecological energy and adult-equivalent biomass model. It does not change the Unity project or replace the full historical Earth viewer.
+This browser research runtime extends Energy Ecology v4 with reference-linked environmental priors, shared physiological suitability, and source-attributed stress accounting. The dimensioned, deliberately provisional energy and adult-equivalent biomass model is retained. It does not change the Unity project or replace the full historical Earth viewer.
 
 ## Run, rebuild, verify
 
-Open `Earth-Rogue-Origins-Energy-Ecology.html` in Chrome or Edge. The HTML is self-contained; no server or network connection is required. If the native ChatGPT preview cannot open it, download the file and launch it in a desktop browser. Python 3 and Node.js are required only to rebuild and run tests; Playwright and Chromium are optional for browser tests.
+Open `Earth-Rogue-Origins-Physiological-Ecology.html` in Chrome or Edge. The HTML is self-contained; no server or network connection is required. If the native ChatGPT preview cannot open it, download the file and launch it in a desktop browser. Python 3 and Node.js are required only to rebuild and run tests; Playwright and Chromium are optional for browser tests.
 
-From the `Research/LivingAnalogue` directory (or the kit's `earth_energy` folder), with the locally prepared `data.json` present:
+From the `Research/LivingAnalogue` directory (or the kit's `earth_physiology` folder), with the locally prepared `data.json` present:
 
 ```sh
 python build.py
 node test.cjs
 python browser.py
-node compare.cjs /path/to/v3/coupled-world.js
+node compare-physiology.cjs /path/to/v4/Research/LivingAnalogue
 ```
 
-The v3 comparison engine is available at Git commit `c736724c017613c19a3f9a6045b59b6bbb3aa083`; retain its companion `ecology.js`. To regenerate the local data bundle, supply the previously downloaded anatomy and lightweight habitat HTMLs to `build.py`, in that order. No network requests are made during packaging. Scientific data and third-party art are not included in Git pending source-specific redistribution review; the offline kit contains the local data bundle. Browser tests used Chromium with `set_content` after administrative policy blocked `file://`; native ChatGPT preview and direct file launch are not verified in the test environment.
+The v4 baseline is available at Git commit `0d51a6a2445c33fc44d6e24e9905a2db9e795884`; retain `coupled-world.js`, `coupled-adapter.js`, `vertical-engine.js`, `energy.js`, and `ecology.js` together. The offline kit includes this baseline subset as `earth_energy`, so `node compare-physiology.cjs` also works without a Git checkout. To regenerate the local data bundle, supply the previously downloaded anatomy and lightweight habitat HTMLs to `build.py`, in that order. No network requests are made during packaging. Scientific data and third-party art are not included in Git pending source-specific redistribution review; the offline kit contains the local data bundle. Browser tests used Chromium with `set_content` after administrative policy blocked `file://`; native ChatGPT preview and direct file launch are not verified in the test environment.
 
 ## Spatial and ecological interpretation
 
@@ -35,7 +35,7 @@ The v3 comparison engine is available at Git commit `c736724c017613c19a3f9a6045b
 - Producer stocks receive accessible NPP in MJ. Secondary consumers draw from producer stock, with 20% retained as secondary production, 20% entering detritus and 60% lost from the modeled energy boundary. These fractions, stock initialization, turnover, sinking and decomposition are scenario choices, not fitted ecosystem parameters. Detrital transfers do not create chemical energy. The nutrient index remains dimensionless rather than a closed carbon, nitrogen or phosphorus cycle.
 - Bird field metabolic expenditure is based on the published 10.5 * (mass_g)^0.681 kJ/day relationship (group-level, not species-specific). Fish and other organism rates are explicit experimental allometries. Gross maintenance demand uses an assumed assimilation fraction of 0.65. Adult-equivalent embodied energy is modeled as 5 MJ/kg wet body mass. Reproduction is limited by food intake above maintenance, a 0.5 retention efficiency, and the existing demographic cap. These conversions and coefficients are not direct calorimetry or taxon-specific measurements.
 - Living biomass is calculated from surviving counts and fixed model mass. Predation transfers dead body energy to intake or detritus; other deaths transfer body energy to detritus. Births add body energy retained from intake. The aggregate conservation invariant tracks stored stock + embodied body energy = initial stocks + initial bodies + introduced body energy + realized primary production - dissipated/unretained energy. The independently reconciled body ledger tracks initial + introduced + births - deaths. Dissipated energy includes unmodeled exports and maintenance losses; it is not measured heat. The accounting does not track individual reserves, gases, nutrient elements or ATP.
-- Version 4 checkpoints include the footprint and energy ledger; older or incompatible versions must reseed. Settings and conservation are checked on restore.
+- Version 5 checkpoints include the footprint, energy ledger and physiological mortality attribution; older or incompatible versions must reseed. Settings and conservation are checked on restore.
 
 ## Sources and evidence boundary
 
@@ -46,9 +46,9 @@ The v3 comparison engine is available at Git commit `c736724c017613c19a3f9a6045b
 
 No new gridded NPP observation product was ingested in v4. Existing climate, relief, marine geometry and ecoregion data are retained. Empirical MOD17 terrestrial NPP and ocean NPP observations remain a calibration priority; distinguish empirical observations, historical reconstructions and modeled extrapolations.
 
-## Verification and matched experiment
+## Historical v4 verification and matched experiment
 
-17 engine checks passed, including local/global food transfer, energy-limited reproduction, independent body ledger reconciliation, no secondary production without primary input, checkpoint equivalence, prior habitat selection guards and sample area scaling. Browser interaction checks passed with zero uncaught errors using Chromium `set_content`. See `tests.json`, `browser-tests.json` and `comparison.json` for raw outputs.
+In the archived v4 experiment, 17 engine checks passed, including local/global food transfer, energy-limited reproduction, independent body ledger reconciliation, no secondary production without primary input, checkpoint equivalence, prior habitat selection guards and sample area scaling. Browser interaction checks passed with zero uncaught errors using Chromium `set_content`. The v4 raw outputs are retained in the Git history. The current `tests.json` and `browser-tests.json` record v5 results.
 
 Three seeds (42, 43, 44), one million initial founders each, shared census per seed, 90 days, no climate interventions or local sessions. Each arm used the same founder placement and prior physiological/encounter rules, but the v4 model differs from v3 in multiple mechanisms; the v3–v4 contrast cannot isolate the effect of any single change. Within v4 the footprint is the changed parameter.
 
@@ -60,3 +60,33 @@ Three seeds (42, 43, 44), one million initial founders each, shared census per s
 | v4 10 ha | 827,817 | 703,136 | 629,941 | 198,982 |
 
 Values are rounded three-seed means. All 1,104 designs remained represented at day 90 in these runs, but their abundance and biomass distributions are not calibrated to observations. The maximum absolute modeled energy residual across the nine v4 runs and their monthly checkpoints was 1.032e-5 MJ. This measures bookkeeping consistency, not biological validity. Increased survival with area does not establish an appropriate carrying capacity. Physiological stress remains substantial even at 10 ha. The next priorities are observed productivity calibration, species-specific physiology, real reproduction and growth schedules, explicit chemical cycles and geological change, and integration with the Unity game.
+
+
+## v5 physiological profile construction
+
+`physiology.js` constructs profiles for all 1,104 existing designs. No new organism measurement dataset is claimed: the profiles reuse AVONET range centroids, the existing 2.5-degree modern monthly air temperature grid, and the five existing depth-reference records. The centroids represent range geometry, not optimal thermal conditions, and the air grid is not a microclimate measurement. A centroid is used for avian designs only when the climate has 12 valid monthly values and the grid cell is on land or the source habitat is coastal/marine. Thirty-eight avian taxa (380 designs) pass these guards; the other 12 avian taxa use the scenario prior. Five marine reference taxa (50 designs) have documented depth envelopes (four FishBase records, one STRI record; two of these are supplementary depth records on MOBS anchors). The other 674 designs have scenario-only thermal profiles. Actual lethal limits, respiratory capacity, acclimation and pressure tolerance measurements remain absent. All oxygen thresholds are experimental group priors. Modern atmospheric composition, lapse rate, water thermocline and oxygen minimum are illustrative, not paleoclimate oxygen reconstructions or WOA observations.
+
+For genotype g, the ambient temperature prior is the annual mean at the source centroid where usable, otherwise 18°C in air or a scenario thermocline evaluated at the preferred depth. Response width is at least 12°C for a supported avian prior (half seasonal amplitude + 7°C), 18°C for other air profiles, and 12°C for water profiles. Thermal variants offset this center by ±4°C in air or ±2°C in water. Thermal fit is 1/(1+((T-center_g)/width)^2), multiplied by the bounded ambient oxygen-to-reference ratio and a soft penalty for depth outside the reported occurrence envelope. Within documented depth ranges the depth-evidence score is 1; this does not establish physiological safety. The existing hard geometric depth/altitude envelope remains separate. Unknown values are flagged and are not interpreted as measured tolerance. At the sea surface the intended organism medium now determines which side of the interface is sampled.
+
+Population survival, vertical and horizontal habitat choices, and specialized founder sampling use the same suitability function. The monthly physiology-death count is apportioned among temperature, oxygen, depth evidence and other stress according to normalized component deficits and largest-remainder rounding. This is model attribution, not a diagnostic cause of death. Local agents retain their reserved cohort genotype and use a time-scaled physiology hazard and an illustrative stress cost multiplier. Local observation still pauses global time; local deaths are recorded once in the separate observation ledger, and individual energy reserves are not part of the global conserved stock. Global physiology affects mortality/reproduction/movement, not the monthly maintenance allometry; metabolic equivalence across scales is incomplete.
+
+## v5 verification and sensitivity experiments
+
+23 engine checks passed, including 6 additional physiology checks (source guards, directional responses, depth evidence, water/air interface, local genotype/score consistency, and attribution/checkpoint/hazard composition). Chromium tests passed with zero uncaught page errors through `set_content`; `file://` navigation was administratively blocked. The native ChatGPT HTML preview remains unverified. Rebuild using `python build.py`, run `node test.cjs` and `python browser.py`, and reproduce the paired comparison with `node compare-physiology.cjs ../earth_energy`. The engine and comparison output are committed; the data bundle and generated art stay outside Git pending redistribution review.
+
+All four comparison configurations use three seeds (42–44), one million initial founders, 1 ha effective footprint per cell, 90 simulated days, no climate intervention or local observation. The first three configurations reuse the v4 census for each seed; the fourth uses revised specialized founder sampling. Scenario-only versus reference-linked v5 profiles isolate the effect of the available reference priors within the matched census; v4 versus v5 also changes oxygen handling, migration and thermal-response parameters, so the contrast cannot isolate one mechanism.
+
+| Configuration | Day 30 | Day 60 | Day 90 | Cumulative physiology deaths | Cumulative starvation deaths |
+|---|---:|---:|---:|---:|---:|
+| v4 universal physiology | 631,126 | 449,945 | 338,354 | 184,642 | 418,265 |
+| v5 scenario-only priors, matched founders | 647,999 | 463,532 | 346,675 | 157,698 | 432,122 |
+| v5 reference priors, matched founders | 637,280 | 452,879 | 337,995 | 174,162 | 424,754 |
+| v5 reference priors + fitted placement | 642,881 | 460,227 | 345,199 | 167,607 | 425,677 |
+
+Rounded means; all 1,104 design labels are represented at day 90 for each run. `physiology-comparison.json` stores all 36 monthly checkpoints. Maximum absolute energy accounting residual was 1.1884e-6 MJ. For the default fitted-placement arm, the modeled day-90 physiology deaths average 165,264 attributed to temperature, 2,343 to oxygen, zero to depth evidence and zero to other; no depth-evidence deaths are expected when the geometric range already constrains positions. The new default is retained for its transparent evidence linkage, not because it maximizes survival. Starvation remains dominant, and the reference-linked profile does not improve day-90 survival on the matched census relative to scenario-only priors. This is a counterexample to treating survival alone as a measure of realism. More independent empirical validation, species-specific tolerance measurements, productivity rasters, reproductive schedules, lifecycle stages and geological evolution are still necessary.
+
+## Additional reference sources
+
+- Tobias et al. (2022), AVONET, https://doi.org/10.1111/ele.13898. Source of geography and morphology, not thermal tolerance.
+- The depth record URLs are retained in the local `vertical.anchors` data and physiological profile occurrence provenance. FishBase: https://www.fishbase.se/; STRI Tropical Eastern Pacific fish database: https://biogeodb.stri.si.edu/sftep/en/thefishes/species/4513.
+- NOAA World Ocean Atlas 2023: https://www.ncei.noaa.gov/access/world-ocean-atlas-2023/. Candidate source for subsequent empirical depth-resolved ocean temperature and dissolved oxygen ingestion; not ingested in v5.
