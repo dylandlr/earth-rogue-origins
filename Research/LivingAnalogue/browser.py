@@ -1,7 +1,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json
-R=Path(__file__).parent; path=R.parent/'Earth-Rogue-Origins-Energy-Ecology.html';errors=[];checks={}
+R=Path(__file__).parent; path=R.parent/'Earth-Rogue-Origins-Physiological-Ecology.html';errors=[];checks={}
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']);page=b.new_page(viewport={'width':1536,'height':1080});page.on('pageerror',lambda e:errors.append(str(e)));page.set_default_timeout(30000)
  try:
