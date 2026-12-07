@@ -1,0 +1,578 @@
+[
+  {
+    "seed": 42,
+    "mode": "original",
+    "day": 30,
+    "total": 666585,
+    "richness": 1104,
+    "births": 31843,
+    "deaths": 365258,
+    "predation": 161,
+    "causes": null,
+    "food": 303694.38995618146,
+    "resourceError": 1.6763806343078613e-7
+  },
+  {
+    "seed": 42,
+    "mode": "original",
+    "day": 60,
+    "total": 503129,
+    "richness": 1104,
+    "births": 65798,
+    "deaths": 562669,
+    "predation": 289,
+    "causes": null,
+    "food": 612509.1019546437,
+    "resourceError": 9.313225746154785e-8
+  },
+  {
+    "seed": 42,
+    "mode": "original",
+    "day": 90,
+    "total": 416473,
+    "richness": 1104,
+    "births": 100200,
+    "deaths": 683727,
+    "predation": 368,
+    "causes": null,
+    "food": 908172.5545065388,
+    "resourceError": 1.471489667892456e-7
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 30,
+    "total": 782772,
+    "richness": 1104,
+    "births": 54901,
+    "deaths": 272129,
+    "predation": 43,
+    "causes": {
+      "natural": 60762,
+      "physiology": 211371,
+      "starvation": 350305
+    },
+    "food": 1576867.055846947,
+    "resourceError": 1.0710209608078003e-7
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 60,
+    "total": 645459,
+    "richness": 1104,
+    "births": 105799,
+    "deaths": 460340,
+    "predation": 113,
+    "causes": {
+      "natural": 60762,
+      "physiology": 211371,
+      "starvation": 350305
+    },
+    "food": 2659746.288089825,
+    "resourceError": 9.872019290924072e-8
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 90,
+    "total": 521456,
+    "richness": 1104,
+    "births": 144063,
+    "deaths": 622607,
+    "predation": 169,
+    "causes": {
+      "natural": 60762,
+      "physiology": 211371,
+      "starvation": 350305
+    },
+    "food": 3557904.0112783723,
+    "resourceError": 9.73232090473175e-8
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 30,
+    "total": 700288,
+    "richness": 1104,
+    "births": 49452,
+    "deaths": 349164,
+    "predation": 110348,
+    "causes": {
+      "natural": 49648,
+      "physiology": 175268,
+      "starvation": 266579
+    },
+    "food": 1576867.055846947,
+    "resourceError": 1.0477378964424133e-7
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 60,
+    "total": 520731,
+    "richness": 1104,
+    "births": 92162,
+    "deaths": 571431,
+    "predation": 191097,
+    "causes": {
+      "natural": 49648,
+      "physiology": 175268,
+      "starvation": 266579
+    },
+    "food": 2619347.4767654045,
+    "resourceError": 1.0756775736808777e-7
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 90,
+    "total": 383627,
+    "richness": 1104,
+    "births": 121878,
+    "deaths": 738251,
+    "predation": 246756,
+    "causes": {
+      "natural": 49648,
+      "physiology": 175268,
+      "starvation": 266579
+    },
+    "food": 3487565.4572010916,
+    "resourceError": 8.055940270423889e-8
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 30,
+    "total": 765423,
+    "richness": 1104,
+    "births": 53818,
+    "deaths": 288395,
+    "predation": 23849,
+    "causes": {
+      "natural": 57863,
+      "physiology": 202900,
+      "starvation": 328310
+    },
+    "food": 1576867.055846947,
+    "resourceError": 1.0523945093154907e-7
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 60,
+    "total": 618983,
+    "richness": 1104,
+    "births": 103393,
+    "deaths": 484410,
+    "predation": 43942,
+    "causes": {
+      "natural": 57863,
+      "physiology": 202900,
+      "starvation": 328310
+    },
+    "food": 2650257.1184157464,
+    "resourceError": 8.754432201385498e-8
+  },
+  {
+    "seed": 42,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 90,
+    "total": 491277,
+    "richness": 1104,
+    "births": 140031,
+    "deaths": 648754,
+    "predation": 59681,
+    "causes": {
+      "natural": 57863,
+      "physiology": 202900,
+      "starvation": 328310
+    },
+    "food": 3541105.371379206,
+    "resourceError": 1.0151416063308716e-7
+  },
+  {
+    "seed": 43,
+    "mode": "original",
+    "day": 30,
+    "total": 660648,
+    "richness": 1104,
+    "births": 31023,
+    "deaths": 370375,
+    "predation": 106,
+    "causes": null,
+    "food": 298208.21782750095,
+    "resourceError": 1.6670674085617065e-7
+  },
+  {
+    "seed": 43,
+    "mode": "original",
+    "day": 60,
+    "total": 495979,
+    "richness": 1104,
+    "births": 64237,
+    "deaths": 568258,
+    "predation": 194,
+    "causes": null,
+    "food": 601282.9863773474,
+    "resourceError": 1.387670636177063e-7
+  },
+  {
+    "seed": 43,
+    "mode": "original",
+    "day": 90,
+    "total": 409942,
+    "richness": 1104,
+    "births": 98110,
+    "deaths": 688168,
+    "predation": 239,
+    "causes": null,
+    "food": 892283.8272886883,
+    "resourceError": 1.955777406692505e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 30,
+    "total": 768794,
+    "richness": 1104,
+    "births": 51641,
+    "deaths": 282847,
+    "predation": 42,
+    "causes": {
+      "natural": 60024,
+      "physiology": 213432,
+      "starvation": 364907
+    },
+    "food": 1544367.3742010375,
+    "resourceError": 1.5925616025924683e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 60,
+    "total": 621926,
+    "richness": 1104,
+    "births": 98834,
+    "deaths": 476908,
+    "predation": 104,
+    "causes": {
+      "natural": 60024,
+      "physiology": 213432,
+      "starvation": 364907
+    },
+    "food": 2540506.1874450743,
+    "resourceError": 1.2945383787155151e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 90,
+    "total": 495382,
+    "richness": 1104,
+    "births": 133911,
+    "deaths": 638529,
+    "predation": 166,
+    "causes": {
+      "natural": 60024,
+      "physiology": 213432,
+      "starvation": 364907
+    },
+    "food": 3376723.5260026176,
+    "resourceError": 1.4435499906539917e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 30,
+    "total": 690728,
+    "richness": 1104,
+    "births": 46887,
+    "deaths": 356159,
+    "predation": 107469,
+    "causes": {
+      "natural": 48794,
+      "physiology": 177741,
+      "starvation": 280103
+    },
+    "food": 1544367.3742010375,
+    "resourceError": 1.5832483768463135e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 60,
+    "total": 507876,
+    "richness": 1104,
+    "births": 87581,
+    "deaths": 579705,
+    "predation": 185416,
+    "causes": {
+      "natural": 48794,
+      "physiology": 177741,
+      "starvation": 280103
+    },
+    "food": 2512900.224700874,
+    "resourceError": 1.4621764421463013e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 90,
+    "total": 370074,
+    "richness": 1104,
+    "births": 115363,
+    "deaths": 745289,
+    "predation": 238651,
+    "causes": {
+      "natural": 48794,
+      "physiology": 177741,
+      "starvation": 280103
+    },
+    "food": 3327419.8589735073,
+    "resourceError": 1.6624107956886292e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 30,
+    "total": 752117,
+    "richness": 1104,
+    "births": 50637,
+    "deaths": 298520,
+    "predation": 23733,
+    "causes": {
+      "natural": 57339,
+      "physiology": 205165,
+      "starvation": 341979
+    },
+    "food": 1544367.3742010375,
+    "resourceError": 1.6065314412117004e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 60,
+    "total": 596950,
+    "richness": 1104,
+    "births": 96705,
+    "deaths": 499755,
+    "predation": 43282,
+    "causes": {
+      "natural": 57339,
+      "physiology": 205165,
+      "starvation": 341979
+    },
+    "food": 2535485.6101241466,
+    "resourceError": 1.564621925354004e-7
+  },
+  {
+    "seed": 43,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 90,
+    "total": 467778,
+    "richness": 1104,
+    "births": 130552,
+    "deaths": 662774,
+    "predation": 58291,
+    "causes": {
+      "natural": 57339,
+      "physiology": 205165,
+      "starvation": 341979
+    },
+    "food": 3370387.1837591194,
+    "resourceError": 1.6577541828155518e-7
+  },
+  {
+    "seed": 44,
+    "mode": "original",
+    "day": 30,
+    "total": 663388,
+    "richness": 1104,
+    "births": 31398,
+    "deaths": 368010,
+    "predation": 173,
+    "causes": null,
+    "food": 296985.2071296717,
+    "resourceError": 1.3504177331924438e-7
+  },
+  {
+    "seed": 44,
+    "mode": "original",
+    "day": 60,
+    "total": 500106,
+    "richness": 1104,
+    "births": 65045,
+    "deaths": 564939,
+    "predation": 304,
+    "causes": null,
+    "food": 603209.9103603445,
+    "resourceError": 9.592622518539429e-8
+  },
+  {
+    "seed": 44,
+    "mode": "original",
+    "day": 90,
+    "total": 413631,
+    "richness": 1104,
+    "births": 99148,
+    "deaths": 685517,
+    "predation": 369,
+    "causes": null,
+    "food": 896258.7572578138,
+    "resourceError": 1.5459954738616943e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 30,
+    "total": 767416,
+    "richness": 1104,
+    "births": 51517,
+    "deaths": 284101,
+    "predation": 65,
+    "causes": {
+      "natural": 59536,
+      "physiology": 209165,
+      "starvation": 367589
+    },
+    "food": 1528303.6753448995,
+    "resourceError": 1.2852251529693604e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 60,
+    "total": 624355,
+    "richness": 1104,
+    "births": 99494,
+    "deaths": 475139,
+    "predation": 152,
+    "causes": {
+      "natural": 59536,
+      "physiology": 209165,
+      "starvation": 367589
+    },
+    "food": 2529580.1626051595,
+    "resourceError": 1.364387571811676e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+explicit prey",
+    "day": 90,
+    "total": 498565,
+    "richness": 1104,
+    "births": 135069,
+    "deaths": 636504,
+    "predation": 214,
+    "causes": {
+      "natural": 59536,
+      "physiology": 209165,
+      "starvation": 367589
+    },
+    "food": 3370980.255342567,
+    "resourceError": 1.1920928955078125e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 30,
+    "total": 687520,
+    "richness": 1104,
+    "births": 46651,
+    "deaths": 359131,
+    "predation": 109373,
+    "causes": {
+      "natural": 48579,
+      "physiology": 173367,
+      "starvation": 282261
+    },
+    "food": 1528303.6753448995,
+    "resourceError": 1.2852251529693604e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 60,
+    "total": 508029,
+    "richness": 1104,
+    "births": 87680,
+    "deaths": 579651,
+    "predation": 186994,
+    "causes": {
+      "natural": 48579,
+      "physiology": 173367,
+      "starvation": 282261
+    },
+    "food": 2498187.9478965774,
+    "resourceError": 1.3737007975578308e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+high prey cap",
+    "day": 90,
+    "total": 370557,
+    "richness": 1104,
+    "births": 115654,
+    "deaths": 745097,
+    "predation": 240890,
+    "causes": {
+      "natural": 48579,
+      "physiology": 173367,
+      "starvation": 282261
+    },
+    "food": 3312787.429193092,
+    "resourceError": 1.19674950838089e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 30,
+    "total": 750392,
+    "richness": 1104,
+    "births": 50504,
+    "deaths": 300112,
+    "predation": 23684,
+    "causes": {
+      "natural": 57070,
+      "physiology": 200675,
+      "starvation": 344777
+    },
+    "food": 1528303.6753448995,
+    "resourceError": 1.280568540096283e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 60,
+    "total": 598712,
+    "richness": 1104,
+    "births": 97146,
+    "deaths": 498434,
+    "predation": 43485,
+    "causes": {
+      "natural": 57070,
+      "physiology": 200675,
+      "starvation": 344777
+    },
+    "food": 2522218.440686501,
+    "resourceError": 1.3224780559539795e-7
+  },
+  {
+    "seed": 44,
+    "mode": "allometric+foraging+bounded prey",
+    "day": 90,
+    "total": 470261,
+    "richness": 1104,
+    "births": 131515,
+    "deaths": 661254,
+    "predation": 58732,
+    "causes": {
+      "natural": 57070,
+      "physiology": 200675,
+      "starvation": 344777
+    },
+    "food": 3357559.476323854,
+    "resourceError": 1.126900315284729e-7
+  }
+]
