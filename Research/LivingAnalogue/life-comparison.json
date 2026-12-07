@@ -1,0 +1,386 @@
+[
+  {
+    "seed": 42,
+    "mode": "v5 instant adults / 1 ha",
+    "day": 30,
+    "total": 648268,
+    "richness": 1104,
+    "births": 11635,
+    "deaths": 363367,
+    "causes": {
+      "natural": 24383,
+      "physiology": 82795,
+      "starvation": 229684
+    },
+    "physiologyCauses": {
+      "temperature": 81592,
+      "oxygen": 1203,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26505,
+    "biomassKg": 858657.8765179972,
+    "stages": [
+      648268,
+      0,
+      0
+    ],
+    "developed": 0,
+    "maturations": 0,
+    "growthMJ": 0,
+    "birthMJ": 7891.997552614963,
+    "energyResidualMJ": 1.0058283805847168e-07
+  },
+  {
+    "seed": 42,
+    "mode": "v5 instant adults / 1 ha",
+    "day": 90,
+    "total": 352897,
+    "richness": 1104,
+    "births": 47512,
+    "deaths": 694615,
+    "causes": {
+      "natural": 51378,
+      "physiology": 165864,
+      "starvation": 421271
+    },
+    "physiologyCauses": {
+      "temperature": 163508,
+      "oxygen": 2356,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 56102,
+    "biomassKg": 315767.3047190267,
+    "stages": [
+      352897,
+      0,
+      0
+    ],
+    "developed": 0,
+    "maturations": 0,
+    "growthMJ": 0,
+    "birthMJ": 21093.520383801864,
+    "energyResidualMJ": 8.419156074523926e-07
+  },
+  {
+    "seed": 42,
+    "mode": "v5 instant adults / 1 ha",
+    "day": 180,
+    "total": 223790,
+    "richness": 1104,
+    "births": 93208,
+    "deaths": 869418,
+    "causes": {
+      "natural": 72991,
+      "physiology": 226587,
+      "starvation": 493587
+    },
+    "physiologyCauses": {
+      "temperature": 223747,
+      "oxygen": 2840,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 76253,
+    "biomassKg": 95716.71759337607,
+    "stages": [
+      223790,
+      0,
+      0
+    ],
+    "developed": 0,
+    "maturations": 0,
+    "growthMJ": 0,
+    "birthMJ": 38541.84099425954,
+    "energyResidualMJ": 3.3676624298095703e-06
+  },
+  {
+    "seed": 42,
+    "mode": "v5 instant adults / 1 ha",
+    "day": 360,
+    "total": 193580,
+    "richness": 1042,
+    "births": 192534,
+    "deaths": 998954,
+    "causes": {
+      "natural": 103340,
+      "physiology": 294522,
+      "starvation": 511796
+    },
+    "physiologyCauses": {
+      "temperature": 291398,
+      "oxygen": 3124,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 89296,
+    "biomassKg": 35185.6940204677,
+    "stages": [
+      193580,
+      0,
+      0
+    ],
+    "developed": 0,
+    "maturations": 0,
+    "growthMJ": 0,
+    "birthMJ": 80323.62977069212,
+    "energyResidualMJ": -1.706928014755249e-05
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 1 ha",
+    "day": 30,
+    "total": 701824,
+    "richness": 1104,
+    "births": 48821,
+    "deaths": 346997,
+    "causes": {
+      "natural": 24418,
+      "physiology": 82624,
+      "starvation": 214058
+    },
+    "physiologyCauses": {
+      "temperature": 81409,
+      "oxygen": 1215,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 25897,
+    "biomassKg": 872846.6208978135,
+    "stages": [
+      653003,
+      48821,
+      0
+    ],
+    "developed": 0,
+    "maturations": 0,
+    "growthMJ": 0,
+    "birthMJ": 733.4476691405772,
+    "energyResidualMJ": 1.043081283569336e-07
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 1 ha",
+    "day": 90,
+    "total": 486741,
+    "richness": 1104,
+    "births": 182380,
+    "deaths": 695639,
+    "causes": {
+      "natural": 60916,
+      "physiology": 176489,
+      "starvation": 400784
+    },
+    "physiologyCauses": {
+      "temperature": 174149,
+      "oxygen": 2340,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 57450,
+    "biomassKg": 329192.65881992964,
+    "stages": [
+      332494,
+      105585,
+      48662
+    ],
+    "developed": 55463,
+    "maturations": 4160,
+    "growthMJ": 11833.584101789434,
+    "birthMJ": 2461.7689210289,
+    "energyResidualMJ": 9.275972843170166e-07
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 1 ha",
+    "day": 180,
+    "total": 385330,
+    "richness": 1104,
+    "births": 319281,
+    "deaths": 933951,
+    "causes": {
+      "natural": 105899,
+      "physiology": 264731,
+      "starvation": 479495
+    },
+    "physiologyCauses": {
+      "temperature": 261728,
+      "oxygen": 3003,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 83826,
+    "biomassKg": 107219.52123611272,
+    "stages": [
+      194414,
+      92228,
+      98688
+    ],
+    "developed": 162371,
+    "maturations": 34704,
+    "growthMJ": 33434.25423331863,
+    "birthMJ": 4224.360487871217,
+    "energyResidualMJ": 3.2745301723480225e-06
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 1 ha",
+    "day": 360,
+    "total": 425797,
+    "richness": 1045,
+    "births": 629121,
+    "deaths": 1203324,
+    "causes": {
+      "natural": 191321,
+      "physiology": 393411,
+      "starvation": 506480
+    },
+    "physiologyCauses": {
+      "temperature": 389689,
+      "oxygen": 3722,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 112112,
+    "biomassKg": 42866.03539028897,
+    "stages": [
+      183495,
+      95263,
+      147039
+    ],
+    "developed": 397714,
+    "maturations": 146017,
+    "growthMJ": 89291.08900184411,
+    "birthMJ": 8940.735909888159,
+    "energyResidualMJ": -1.385807991027832e-05
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 10 ha",
+    "day": 30,
+    "total": 1002750,
+    "richness": 1104,
+    "births": 213407,
+    "deaths": 210657,
+    "causes": {
+      "natural": 24417,
+      "physiology": 82921,
+      "starvation": 80947
+    },
+    "physiologyCauses": {
+      "temperature": 81726,
+      "oxygen": 1195,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 22372,
+    "biomassKg": 1118835.2384019312,
+    "stages": [
+      789343,
+      213407,
+      0
+    ],
+    "developed": 0,
+    "maturations": 0,
+    "growthMJ": 0,
+    "birthMJ": 18672.498871093743,
+    "energyResidualMJ": 4.0531158447265625e-06
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 10 ha",
+    "day": 90,
+    "total": 934687,
+    "richness": 1104,
+    "births": 504381,
+    "deaths": 569694,
+    "causes": {
+      "natural": 89569,
+      "physiology": 219747,
+      "starvation": 195564
+    },
+    "physiologyCauses": {
+      "temperature": 215320,
+      "oxygen": 4427,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 64814,
+    "biomassKg": 628721.5174017047,
+    "stages": [
+      520790,
+      259068,
+      154829
+    ],
+    "developed": 179945,
+    "maturations": 14756,
+    "growthMJ": 298912.15573023894,
+    "birthMJ": 32273.59483066569,
+    "energyResidualMJ": -8.881092071533203e-06
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 10 ha",
+    "day": 180,
+    "total": 895139,
+    "richness": 1104,
+    "births": 848608,
+    "deaths": 953469,
+    "causes": {
+      "natural": 188013,
+      "physiology": 388379,
+      "starvation": 257259
+    },
+    "physiologyCauses": {
+      "temperature": 379523,
+      "oxygen": 8856,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 119818,
+    "biomassKg": 374917.240958838,
+    "stages": [
+      396795,
+      228516,
+      269828
+    ],
+    "developed": 451709,
+    "maturations": 97518,
+    "growthMJ": 637065.5699804852,
+    "birthMJ": 43981.29945023104,
+    "energyResidualMJ": 1.0907649993896484e-05
+  },
+  {
+    "seed": 42,
+    "mode": "v6 staged / 10 ha",
+    "day": 360,
+    "total": 1146319,
+    "richness": 1058,
+    "births": 1704842,
+    "deaths": 1558523,
+    "causes": {
+      "natural": 399581,
+      "physiology": 667693,
+      "starvation": 288513
+    },
+    "physiologyCauses": {
+      "temperature": 653125,
+      "oxygen": 14568,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 202736,
+    "biomassKg": 263531.94096338097,
+    "stages": [
+      463090,
+      271740,
+      411489
+    ],
+    "developed": 1093355,
+    "maturations": 398521,
+    "growthMJ": 1181414.7403998165,
+    "birthMJ": 70367.09373433693,
+    "energyResidualMJ": 3.927946090698242e-05
+  }
+]
