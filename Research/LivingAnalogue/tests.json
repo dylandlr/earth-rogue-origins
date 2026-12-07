@@ -37,16 +37,16 @@
       "designs": 1104,
       "eligible": 1104,
       "excluded": [],
-      "cohorts": 48690,
+      "cohorts": 48792,
       "layers": [
         40770,
         172140,
         285390,
         0,
-        202429,
-        9425,
-        10559,
-        6751,
+        202390,
+        9127,
+        11995,
+        5652,
         0,
         272536,
         0
@@ -60,8 +60,8 @@
   {
     "name": "Reserve a live resident from a generated deep-water cell",
     "observed": {
-      "site": 13,
-      "design": "ero-067-06",
+      "site": 62,
+      "design": "ero-057-07",
       "total": 1000000
     }
   },
@@ -77,22 +77,22 @@
     "name": "Monthly planetary evolution shares the exact resource ledger",
     "observed": {
       "day": 30,
-      "total": 636622,
-      "births": 11696,
-      "deaths": 375079,
-      "foodConsumed": 4044964.5173329115,
-      "verticalMoves": 6593,
-      "migrations": 10691,
+      "total": 648484,
+      "births": 11608,
+      "deaths": 363129,
+      "foodConsumed": 3968067.627371796,
+      "verticalMoves": 6589,
+      "migrations": 6251,
       "sunk": 491914.69649201503,
-      "resourceError": -1.1362135410308838e-7
+      "resourceError": -2.0489096641540527e-7
     }
   },
   {
     "name": "Checkpoint resume deterministic with climate intervention",
     "observed": {
       "day": 60,
-      "total": 450979,
-      "resourceError": 2.7194619178771973e-7
+      "total": 456440,
+      "resourceError": 1.1175870895385742e-7
     }
   },
   {
@@ -117,10 +117,10 @@
   {
     "name": "Mortality ledger reconciles and incompatible ecology checkpoint is rejected",
     "observed": {
-      "natural": 39907,
-      "physiology": 151646,
-      "starvation": 347204,
-      "predation": 43588,
+      "natural": 40156,
+      "physiology": 139075,
+      "starvation": 350585,
+      "predation": 44200,
       "local": 1
     }
   },
@@ -141,21 +141,21 @@
   {
     "name": "Births require available food energy and body mass ledger reconciles",
     "observed": {
-      "observed": 18061738.817209996,
-      "expected": 18061738.817209676,
+      "observed": 18176067.038599625,
+      "expected": 18176067.038599305,
       "error": 3.203749656677246e-7,
-      "bodyError": -7.729977369308472e-8,
-      "bodyMJ": 2407890.3720044345,
-      "stockMJ": 15653848.445205562,
-      "sinkMJ": 13556617.387183176,
-      "biomassKg": 481578.0744008869
+      "bodyError": 9.778887033462524e-8,
+      "bodyMJ": 2496334.082281897,
+      "stockMJ": 15679732.95631773,
+      "sinkMJ": 13441727.024044743,
+      "biomassKg": 499266.81645637937
     }
   },
   {
     "name": "Local MJ consumption transfers exactly once into the planetary energy ledger",
     "observed": {
-      "consumedMJ": 0.008757920935750008,
-      "energyResidualMJ": 3.166496753692627e-7
+      "consumedMJ": 0.00875828880816698,
+      "energyResidualMJ": 3.241002559661865e-7
     }
   },
   {
@@ -164,6 +164,58 @@
       "inputMJ": 5512780.188034334,
       "secondaryMJ": 496150.2169230975,
       "energyResidualMJ": -4.284083843231201e-8
+    }
+  },
+  {
+    "name": "Thermal profile provenance for every design; missing and ocean-centroid guards",
+    "observed": {
+      "scenario prior; no thermal tolerance measurement": 674,
+      "AVONET range centroid × modern monthly air climate (ambient proxy)": 380,
+      "modeled thermocline at design preferred depth; documented occurrence depth only": 50
+    }
+  },
+  {
+    "name": "Temperature, oxygen and genotype effects are directional and bounded",
+    "observed": {
+      "warm": 1,
+      "cold": 0.6923076923076923,
+      "lowOxygen": 0.35714285714285715,
+      "hot": 0.0789041095890411
+    }
+  },
+  {
+    "name": "Occurrence envelope is not a lethal pressure limit; unknown depth does not imply certainty",
+    "observed": {
+      "reportedDepthRange": [
+        3110,
+        7965
+      ],
+      "inside": 1,
+      "outside": 0.033444465960189546
+    }
+  },
+  {
+    "name": "Water-side surface boundary and consistent modeled dissolved oxygen",
+    "observed": {
+      "surfaceOxygen": 6.732910225020466,
+      "oxygenMinimum": 2.7
+    }
+  },
+  {
+    "name": "Local observation preserves inherited genotype and uses planetary physiology",
+    "observed": {
+      "variant": 0,
+      "fit": 0.9730129129441004
+    }
+  },
+  {
+    "name": "Physiological mortality attribution reconciles; time-scaled hazard composes",
+    "observed": {
+      "temperature": 137162,
+      "oxygen": 1913,
+      "pressure": 0,
+      "other": 0,
+      "monthlyHazard": 0.168
     }
   }
 ]
