@@ -1,0 +1,785 @@
+[
+  {
+    "seed": 42,
+    "mode": "v4 universal physiology",
+    "day": 30,
+    "total": 636429,
+    "richness": 1104,
+    "births": 11588,
+    "deaths": 375159,
+    "causes": {
+      "natural": 24471,
+      "physiology": 94330,
+      "starvation": 230257
+    },
+    "physiologyCauses": null,
+    "predation": 26101,
+    "biomassKg": 832472.5261756683,
+    "energyResidualMJ": 8.195638656616211e-8
+  },
+  {
+    "seed": 42,
+    "mode": "v4 universal physiology",
+    "day": 60,
+    "total": 455825,
+    "richness": 1104,
+    "births": 33789,
+    "deaths": 577964,
+    "causes": {
+      "natural": 40066,
+      "physiology": 148821,
+      "starvation": 345600
+    },
+    "physiologyCauses": null,
+    "predation": 43477,
+    "biomassKg": 485244.4419394021,
+    "energyResidualMJ": 3.0547380447387695e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v4 universal physiology",
+    "day": 90,
+    "total": 347124,
+    "richness": 1104,
+    "births": 49649,
+    "deaths": 702525,
+    "causes": {
+      "natural": 51096,
+      "physiology": 183786,
+      "starvation": 412349
+    },
+    "physiologyCauses": null,
+    "predation": 55294,
+    "biomassKg": 292655.47362618096,
+    "energyResidualMJ": 0.0000010058283805847168
+  },
+  {
+    "seed": 42,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 30,
+    "total": 653882,
+    "richness": 1104,
+    "births": 11639,
+    "deaths": 357757,
+    "causes": {
+      "natural": 24221,
+      "physiology": 77051,
+      "starvation": 230384
+    },
+    "physiologyCauses": {
+      "temperature": 75761,
+      "oxygen": 1290,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26101,
+    "biomassKg": 865672.8732119098,
+    "energyResidualMJ": 1.6763806343078613e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 60,
+    "total": 471089,
+    "richness": 1104,
+    "births": 32067,
+    "deaths": 560978,
+    "causes": {
+      "natural": 40215,
+      "physiology": 124192,
+      "starvation": 352694
+    },
+    "physiologyCauses": {
+      "temperature": 122148,
+      "oxygen": 2044,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 43877,
+    "biomassKg": 516840.41292487556,
+    "energyResidualMJ": 3.3527612686157227e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 90,
+    "total": 354433,
+    "richness": 1104,
+    "births": 46036,
+    "deaths": 691603,
+    "causes": {
+      "natural": 51556,
+      "physiology": 156950,
+      "starvation": 426988
+    },
+    "physiologyCauses": {
+      "temperature": 154495,
+      "oxygen": 2455,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 56109,
+    "biomassKg": 318953.7805698242,
+    "energyResidualMJ": 0.000001080334186553955
+  },
+  {
+    "seed": 42,
+    "mode": "v5 reference priors, matched founders",
+    "day": 30,
+    "total": 643442,
+    "richness": 1104,
+    "births": 11482,
+    "deaths": 368040,
+    "causes": {
+      "natural": 24367,
+      "physiology": 87291,
+      "starvation": 230281
+    },
+    "physiologyCauses": {
+      "temperature": 86017,
+      "oxygen": 1274,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26101,
+    "biomassKg": 854802.4623862657,
+    "energyResidualMJ": 1.4901161193847656e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v5 reference priors, matched founders",
+    "day": 60,
+    "total": 461055,
+    "richness": 1104,
+    "births": 32243,
+    "deaths": 571188,
+    "causes": {
+      "natural": 40220,
+      "physiology": 138504,
+      "starvation": 348846
+    },
+    "physiologyCauses": {
+      "temperature": 136484,
+      "oxygen": 2020,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 43618,
+    "biomassKg": 508764.1465528011,
+    "energyResidualMJ": 3.0547380447387695e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v5 reference priors, matched founders",
+    "day": 90,
+    "total": 345841,
+    "richness": 1104,
+    "births": 46066,
+    "deaths": 700225,
+    "causes": {
+      "natural": 51489,
+      "physiology": 173060,
+      "starvation": 419979
+    },
+    "physiologyCauses": {
+      "temperature": 170611,
+      "oxygen": 2449,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 55697,
+    "biomassKg": 311815.35898818495,
+    "energyResidualMJ": 9.648501873016357e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 30,
+    "total": 648268,
+    "richness": 1104,
+    "births": 11635,
+    "deaths": 363367,
+    "causes": {
+      "natural": 24383,
+      "physiology": 82795,
+      "starvation": 229684
+    },
+    "physiologyCauses": {
+      "temperature": 81592,
+      "oxygen": 1203,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26505,
+    "biomassKg": 858657.8765179972,
+    "energyResidualMJ": 1.0058283805847168e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 60,
+    "total": 466748,
+    "richness": 1104,
+    "births": 32208,
+    "deaths": 565460,
+    "causes": {
+      "natural": 40010,
+      "physiology": 132020,
+      "starvation": 349300
+    },
+    "physiologyCauses": {
+      "temperature": 130094,
+      "oxygen": 1926,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 44130,
+    "biomassKg": 513276.1608619977,
+    "energyResidualMJ": 2.942979335784912e-7
+  },
+  {
+    "seed": 42,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 90,
+    "total": 352897,
+    "richness": 1104,
+    "births": 47512,
+    "deaths": 694615,
+    "causes": {
+      "natural": 51378,
+      "physiology": 165864,
+      "starvation": 421271
+    },
+    "physiologyCauses": {
+      "temperature": 163508,
+      "oxygen": 2356,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 56102,
+    "biomassKg": 315767.3047190267,
+    "energyResidualMJ": 8.419156074523926e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v4 universal physiology",
+    "day": 30,
+    "total": 627344,
+    "richness": 1104,
+    "births": 11363,
+    "deaths": 384019,
+    "causes": {
+      "natural": 24345,
+      "physiology": 97266,
+      "starvation": 235315
+    },
+    "physiologyCauses": null,
+    "predation": 27093,
+    "biomassKg": 824577.9735019627,
+    "energyResidualMJ": 4.0978193283081055e-8
+  },
+  {
+    "seed": 43,
+    "mode": "v4 universal physiology",
+    "day": 60,
+    "total": 444948,
+    "richness": 1104,
+    "births": 32481,
+    "deaths": 587533,
+    "causes": {
+      "natural": 39487,
+      "physiology": 152301,
+      "starvation": 351012
+    },
+    "physiologyCauses": null,
+    "predation": 44733,
+    "biomassKg": 479841.262090511,
+    "energyResidualMJ": 2.7939677238464355e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v4 universal physiology",
+    "day": 90,
+    "total": 333844,
+    "richness": 1104,
+    "births": 46970,
+    "deaths": 713126,
+    "causes": {
+      "natural": 50363,
+      "physiology": 186832,
+      "starvation": 419549
+    },
+    "physiologyCauses": null,
+    "predation": 56382,
+    "biomassKg": 287684.13775487925,
+    "energyResidualMJ": 0.0000011399388313293457
+  },
+  {
+    "seed": 43,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 30,
+    "total": 644242,
+    "richness": 1104,
+    "births": 11305,
+    "deaths": 367063,
+    "causes": {
+      "natural": 24197,
+      "physiology": 80421,
+      "starvation": 235352
+    },
+    "physiologyCauses": {
+      "temperature": 79139,
+      "oxygen": 1282,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 27093,
+    "biomassKg": 854324.5927193927,
+    "energyResidualMJ": 1.4528632164001465e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 60,
+    "total": 458798,
+    "richness": 1104,
+    "births": 29285,
+    "deaths": 570487,
+    "causes": {
+      "natural": 39888,
+      "physiology": 127776,
+      "starvation": 357791
+    },
+    "physiologyCauses": {
+      "temperature": 125745,
+      "oxygen": 2031,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 45032,
+    "biomassKg": 505334.75321243313,
+    "energyResidualMJ": 2.905726432800293e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 90,
+    "total": 343756,
+    "richness": 1104,
+    "births": 43335,
+    "deaths": 699579,
+    "causes": {
+      "natural": 50947,
+      "physiology": 158302,
+      "starvation": 433345
+    },
+    "physiologyCauses": {
+      "temperature": 155845,
+      "oxygen": 2457,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 56985,
+    "biomassKg": 307973.6232110215,
+    "energyResidualMJ": 0.0000010579824447631836
+  },
+  {
+    "seed": 43,
+    "mode": "v5 reference priors, matched founders",
+    "day": 30,
+    "total": 632945,
+    "richness": 1104,
+    "births": 11088,
+    "deaths": 378143,
+    "causes": {
+      "natural": 24447,
+      "physiology": 91240,
+      "starvation": 235363
+    },
+    "physiologyCauses": {
+      "temperature": 89964,
+      "oxygen": 1276,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 27093,
+    "biomassKg": 844614.4256601431,
+    "energyResidualMJ": 1.2665987014770508e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v5 reference priors, matched founders",
+    "day": 60,
+    "total": 447470,
+    "richness": 1104,
+    "births": 29092,
+    "deaths": 581622,
+    "causes": {
+      "natural": 40032,
+      "physiology": 142985,
+      "starvation": 353920
+    },
+    "physiologyCauses": {
+      "temperature": 140968,
+      "oxygen": 2017,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 44685,
+    "biomassKg": 497630.4975440044,
+    "energyResidualMJ": 3.0174851417541504e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v5 reference priors, matched founders",
+    "day": 90,
+    "total": 334609,
+    "richness": 1104,
+    "births": 42835,
+    "deaths": 708226,
+    "causes": {
+      "natural": 50905,
+      "physiology": 175593,
+      "starvation": 425359
+    },
+    "physiologyCauses": {
+      "temperature": 173148,
+      "oxygen": 2445,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 56369,
+    "biomassKg": 301073.948115426,
+    "energyResidualMJ": 0.0000010766088962554932
+  },
+  {
+    "seed": 43,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 30,
+    "total": 638795,
+    "richness": 1104,
+    "births": 11346,
+    "deaths": 372551,
+    "causes": {
+      "natural": 24171,
+      "physiology": 87490,
+      "starvation": 234081
+    },
+    "physiologyCauses": {
+      "temperature": 86218,
+      "oxygen": 1272,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26809,
+    "biomassKg": 850289.520021587,
+    "energyResidualMJ": 1.7136335372924805e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 60,
+    "total": 455349,
+    "richness": 1104,
+    "births": 30650,
+    "deaths": 575301,
+    "causes": {
+      "natural": 39812,
+      "physiology": 137903,
+      "starvation": 353127
+    },
+    "physiologyCauses": {
+      "temperature": 135896,
+      "oxygen": 2007,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 44459,
+    "biomassKg": 503733.3594723886,
+    "energyResidualMJ": 2.905726432800293e-7
+  },
+  {
+    "seed": 43,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 90,
+    "total": 342191,
+    "richness": 1104,
+    "births": 44950,
+    "deaths": 702759,
+    "causes": {
+      "natural": 50880,
+      "physiology": 170145,
+      "starvation": 425487
+    },
+    "physiologyCauses": {
+      "temperature": 167737,
+      "oxygen": 2408,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 56247,
+    "biomassKg": 306995.00794710487,
+    "energyResidualMJ": 0.0000010915100574493408
+  },
+  {
+    "seed": 44,
+    "mode": "v4 universal physiology",
+    "day": 30,
+    "total": 629605,
+    "richness": 1104,
+    "births": 11809,
+    "deaths": 382204,
+    "causes": {
+      "natural": 24483,
+      "physiology": 94715,
+      "starvation": 236549
+    },
+    "physiologyCauses": null,
+    "predation": 26457,
+    "biomassKg": 830341.6185483533,
+    "energyResidualMJ": 4.470348358154297e-8
+  },
+  {
+    "seed": 44,
+    "mode": "v4 universal physiology",
+    "day": 60,
+    "total": 449063,
+    "richness": 1104,
+    "births": 33703,
+    "deaths": 584640,
+    "causes": {
+      "natural": 39933,
+      "physiology": 148874,
+      "starvation": 351991
+    },
+    "physiologyCauses": null,
+    "predation": 43842,
+    "biomassKg": 481265.1421150402,
+    "energyResidualMJ": 2.3096799850463867e-7
+  },
+  {
+    "seed": 44,
+    "mode": "v4 universal physiology",
+    "day": 90,
+    "total": 334094,
+    "richness": 1104,
+    "births": 46744,
+    "deaths": 712650,
+    "causes": {
+      "natural": 51013,
+      "physiology": 183309,
+      "starvation": 422898
+    },
+    "physiologyCauses": null,
+    "predation": 55430,
+    "biomassKg": 289113.9747248162,
+    "energyResidualMJ": 0.0000010356307029724121
+  },
+  {
+    "seed": 44,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 30,
+    "total": 645873,
+    "richness": 1104,
+    "births": 11860,
+    "deaths": 365987,
+    "causes": {
+      "natural": 24262,
+      "physiology": 78697,
+      "starvation": 236571
+    },
+    "physiologyCauses": {
+      "temperature": 77421,
+      "oxygen": 1276,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26457,
+    "biomassKg": 858831.8692338509,
+    "energyResidualMJ": 1.1175870895385742e-8
+  },
+  {
+    "seed": 44,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 60,
+    "total": 460710,
+    "richness": 1104,
+    "births": 29947,
+    "deaths": 569237,
+    "causes": {
+      "natural": 39863,
+      "physiology": 126273,
+      "starvation": 359111
+    },
+    "physiologyCauses": {
+      "temperature": 124246,
+      "oxygen": 2027,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 43990,
+    "biomassKg": 513169.33468405996,
+    "energyResidualMJ": 2.2351741790771484e-7
+  },
+  {
+    "seed": 44,
+    "mode": "v5 scenario-only priors, matched founders",
+    "day": 90,
+    "total": 341837,
+    "richness": 1104,
+    "births": 42610,
+    "deaths": 700773,
+    "causes": {
+      "natural": 51031,
+      "physiology": 157843,
+      "starvation": 436033
+    },
+    "physiologyCauses": {
+      "temperature": 155399,
+      "oxygen": 2444,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 55866,
+    "biomassKg": 317135.39957014116,
+    "energyResidualMJ": 0.0000011883676052093506
+  },
+  {
+    "seed": 44,
+    "mode": "v5 reference priors, matched founders",
+    "day": 30,
+    "total": 635453,
+    "richness": 1104,
+    "births": 11725,
+    "deaths": 376272,
+    "causes": {
+      "natural": 24248,
+      "physiology": 88908,
+      "starvation": 236659
+    },
+    "physiologyCauses": {
+      "temperature": 87625,
+      "oxygen": 1283,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26457,
+    "biomassKg": 849246.5686038046,
+    "energyResidualMJ": 7.450580596923828e-8
+  },
+  {
+    "seed": 44,
+    "mode": "v5 reference priors, matched founders",
+    "day": 60,
+    "total": 450113,
+    "richness": 1104,
+    "births": 29584,
+    "deaths": 579471,
+    "causes": {
+      "natural": 39526,
+      "physiology": 140512,
+      "starvation": 355557
+    },
+    "physiologyCauses": {
+      "temperature": 138505,
+      "oxygen": 2007,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 43876,
+    "biomassKg": 502402.06132054166,
+    "energyResidualMJ": 1.4528632164001465e-7
+  },
+  {
+    "seed": 44,
+    "mode": "v5 reference priors, matched founders",
+    "day": 90,
+    "total": 333536,
+    "richness": 1104,
+    "births": 42276,
+    "deaths": 708740,
+    "causes": {
+      "natural": 50570,
+      "physiology": 173832,
+      "starvation": 428923
+    },
+    "physiologyCauses": {
+      "temperature": 171421,
+      "oxygen": 2411,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 55415,
+    "biomassKg": 304858.8274339441,
+    "energyResidualMJ": 0.0000011399388313293457
+  },
+  {
+    "seed": 44,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 30,
+    "total": 641579,
+    "richness": 1104,
+    "births": 12092,
+    "deaths": 370513,
+    "causes": {
+      "natural": 24385,
+      "physiology": 84518,
+      "starvation": 235243
+    },
+    "physiologyCauses": {
+      "temperature": 83330,
+      "oxygen": 1188,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 26367,
+    "biomassKg": 856234.1966854874,
+    "energyResidualMJ": 1.8998980522155762e-7
+  },
+  {
+    "seed": 44,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 60,
+    "total": 458584,
+    "richness": 1104,
+    "births": 31181,
+    "deaths": 572597,
+    "causes": {
+      "natural": 39882,
+      "physiology": 134312,
+      "starvation": 354712
+    },
+    "physiologyCauses": {
+      "temperature": 132430,
+      "oxygen": 1882,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 43691,
+    "biomassKg": 508971.98581682006,
+    "energyResidualMJ": 4.6193599700927734e-7
+  },
+  {
+    "seed": 44,
+    "mode": "v5 reference priors + fitted placement",
+    "day": 90,
+    "total": 340509,
+    "richness": 1104,
+    "births": 44208,
+    "deaths": 703699,
+    "causes": {
+      "natural": 51101,
+      "physiology": 166813,
+      "starvation": 430273
+    },
+    "physiologyCauses": {
+      "temperature": 164547,
+      "oxygen": 2266,
+      "pressure": 0,
+      "other": 0
+    },
+    "predation": 55512,
+    "biomassKg": 311254.1054309473,
+    "energyResidualMJ": 0.00000112876296043396
+  }
+]
