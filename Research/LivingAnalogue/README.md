@@ -1,3 +1,43 @@
+# Earth: Rogue Origins — Functional Anatomy (v7)
+
+This release adds group-informed functional respiratory, transport, and digestive profiles to the v6 stage-structured planetary research runtime. It retains all 1,104 designs and the existing environmental data. It is not an anatomical reconstruction of internal organs, a calibrated physiological model, or a change to the Unity game.
+
+## Run and reproduce
+
+Open `Earth-Rogue-Origins-Functional-Anatomy.html` in a desktop browser. Rebuild with `python build.py`, run `node test.cjs`, and optionally `python browser.py` (Playwright/Chromium). A local `data.json` is required for rebuilding; it is included in the offline kit but excluded from Git pending redistribution review. The kit includes the v6 baseline in `earth_life` for `node compare-organs.cjs ../earth_life 42,43,44 90`. Baseline Git commit: `b1aa041ed9cb4702c26190e94e4240e872ccf8b3`. The v7 checkpoint schema rejects v6 and older states; reseed rather than silently change the accounting model. The older comparison scripts and archived results are version-specific; use the corresponding historical checkout to reproduce those runs.
+
+## Mechanisms and evidence
+
+- `organ-systems.js` assigns taxon-level analogues of respiratory, transport and digestive systems; fictional founder internal anatomy remains explicitly unresolved except the insect-inspired tracheal inference. These are functional profiles, not separately simulated organ geometry, valves, fluid flows or tissue cells. Organ topologies follow comparative anatomy: OpenStax *Biology 2e*, [Systems of Gas Exchange](https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange) and [Overview of the Circulatory System](https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system).
+- Ventilation and internal delivery capacity are dimensionless scenario ratios relative to net maintenance. Oxygen extraction varies with the existing modeled ambient oxygen and the earlier group reference threshold. Delivery is the minimum of extraction and transport; oxygen fit is the delivery-to-demand ratio capped at one. The previous oxygen factor is replaced, not multiplied twice. Developmental capacity factors are 0.90 and 0.97 for newborns and juveniles. Local flight activity increases demand and insufficient delivery slows horizontal movement. Missing oxygen remains unknown, with a neutral extraction scenario; neither atmospheric nor ocean oxygen fields are empirical paleoreconstructions. Capacity values are not measured, and no oxygen mass balance is claimed.
+- Food uptake is gross MJ, constrained by diet, available stock, net energy requirement, stage-specific modeled intake capacity, and the shared prey budget. Daily gross capacity is a multiple of modeled net daily maintenance; factors are 0.85 and 0.95 for newborns and juveniles. Assimilation coefficients: general producer 0.45, specialized seed/fruit/nectar producer 0.78, omnivorous producer 0.55, plankton 0.65, insect 0.78, detritus 0.25, animal prey 0.80. These are experimental approximations informed by the diet-dependent assimilation discussion in [Representing the acquisition and use of energy by individuals in agent-based models of animal populations](https://doi.org/10.1111/2041-210x.12002), not measured species-level coefficients. The producer pool still conflates distinct plants and edible plant tissues.
+- Assimilated net energy pays maintenance first, and remaining energy supports growth or birth with the existing retention efficiency. All unassimilated modeled food energy is transferred to detritus, an experimental assumption rather than measured egestion. The ledger checks gross food and prey ingestion = assimilation + digestive waste, independently of the existing body, population and resource balances. Cumulative intake includes repeated consumption of recycled organic matter, not unique energy input.
+- Local agents use the same diet efficiencies and physiology capacities. Waste from local feeding is returned exactly once to the shared resource ledger; local viewing still pauses global time and individual reserves are not themselves global conserved stocks. No local reproduction, developmental transition or actual blood/gas flow is simulated. The anatomy inspector exposes source labels, functional topology, oxygen extraction/transport and assimilation, not a 3D internal organ mesh.
+
+## Verification and matched experiment
+
+33 automated engine checks passed, including the 28 inherited v6 checks and five added organ/digestion checks. The avian test profile delivered 1.65 times maintenance in normoxia versus 0.385714 in hypoxia (scenario ratios), and a transport ceiling of 1.65 under elevated oxygen; a demand of twice maintenance had oxygen adequacy 0.825. In the controlled quail ingestion test, 8,629.134115 MJ gross reconciled to 6,730.724610 MJ assimilated and 1,898.409505 MJ returned waste. The local transfer test confirms repeat synchronization does not duplicate waste. Chromium interaction checks passed, including organ inspection, resident observation, introduction, return, monthly advance, newborn observation, checkpoint restoration, and missing-data rejection; zero uncaught browser errors. Direct file navigation was administratively blocked, so Chromium used set_content. Native ChatGPT HTML preview remains unverified.
+
+The paired comparison uses three seeds (42,43,44), a v6-derived common founder census per seed (one million adults), modern data, 1 ha effective sampled footprint per cell, 90 days, no intervention or local observation. `organs-comparison.json` contains all 18 monthly records. Rounded three-seed means:
+
+| Metric | v6 | v7 |
+|---|---:|---:|
+| Day 30 population | 694,659 | 670,769 |
+| Day 60 population | 563,733 | 513,465 |
+| Day 90 population | 473,964 | 439,258 |
+| Day 90 biomass kg | 325,184 | 323,872 |
+| Cumulative births | 175,093 | 149,409 |
+| Cumulative maturation | 3,967 | 2,130 |
+| Cumulative oxygen-attributed deaths | 2,371 | 718 |
+| Cumulative starvation deaths | 405,487 | 425,956 |
+| Day 90 represented designs | 1,104 | 1,104 |
+
+Mean v7 gross ingestion 9,613,233.274397 MJ, assimilation 4,398,560.618268 MJ, digestive waste 5,214,672.656128 MJ. Max absolute energy residual across comparison checkpoints 1.523644e-6 MJ, max digestive residual 4.069880e-7 MJ. These are internal accounting validations, not evidence of calibrated real-world rates. The combined model change does not isolate organ capacity from new digestion rules; reduced modeled oxygen mortality is not necessarily improved realism. The lower maturation and higher starvation rates warrant targeted diet, throughput and retention-efficiency sensitivity tests. Remaining priorities: empirical NPP and ocean chemistry, calibrated ontogeny, functional organ geometry, heritable multi-trait physiology, speciation and geological evolution.
+
+---
+
+# Historical v6 documentation (archived; v7 overrides conflicting model and build statements)
+
 # Earth: Rogue Origins — Life Cycles (v6)
 
 The browser research runtime now models newborn, juvenile, and mature-adult cohorts with stage-dependent masses, metabolic demand and energy-constrained maturation. Unity and the full historical Earth viewer are unchanged.
