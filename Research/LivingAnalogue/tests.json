@@ -37,15 +37,15 @@
       "designs": 1104,
       "eligible": 1104,
       "excluded": [],
-      "cohorts": 48792,
+      "cohorts": 48794,
       "layers": [
         40770,
         172140,
         285390,
         0,
-        202390,
-        9127,
-        11995,
+        202315,
+        9352,
+        11845,
         5652,
         0,
         272536,
@@ -77,22 +77,22 @@
     "name": "Monthly planetary evolution shares the exact resource ledger",
     "observed": {
       "day": 30,
-      "total": 702031,
-      "births": 48796,
-      "deaths": 346770,
-      "foodConsumed": 3932768.2817454357,
-      "verticalMoves": 6574,
-      "migrations": 6283,
+      "total": 676486,
+      "births": 45924,
+      "deaths": 369443,
+      "foodConsumed": 4010053.844569145,
+      "verticalMoves": 6998,
+      "migrations": 6109,
       "sunk": 491914.69649201503,
-      "resourceError": -1.6577541828155518e-7
+      "resourceError": -4.507601261138916e-7
     }
   },
   {
     "name": "Checkpoint resume deterministic with climate intervention",
     "observed": {
       "day": 60,
-      "total": 554846,
-      "resourceError": -9.313225746154785e-9
+      "total": 508809,
+      "resourceError": 0.0000013783574104309082
     }
   },
   {
@@ -117,10 +117,10 @@
   {
     "name": "Mortality ledger reconciles and incompatible ecology checkpoint is rejected",
     "observed": {
-      "natural": 42817,
-      "physiology": 143822,
-      "starvation": 333436,
-      "predation": 44162,
+      "natural": 42468,
+      "physiology": 139505,
+      "starvation": 358915,
+      "predation": 43993,
       "local": 1
     }
   },
@@ -141,21 +141,22 @@
   {
     "name": "Births require available food energy and body mass ledger reconciles",
     "observed": {
-      "observed": 18229004.327838406,
-      "expected": 18229004.327838108,
-      "error": 2.980232238769531e-7,
-      "bodyError": 1.9650906324386597e-7,
-      "bodyMJ": 2570863.843125335,
-      "stockMJ": 15658140.484713072,
-      "sinkMJ": 13388840.656757953,
-      "biomassKg": 514172.76862506696
+      "observed": 20512168.465244833,
+      "expected": 20512168.465245213,
+      "error": -3.7997961044311523e-7,
+      "bodyError": 1.4435499906539917e-7,
+      "bodyMJ": 2561568.931268626,
+      "stockMJ": 17950599.53397621,
+      "sinkMJ": 11105746.708694097,
+      "digestionError": 1.0896474123001099e-7,
+      "biomassKg": 512313.7862537252
     }
   },
   {
     "name": "Local MJ consumption transfers exactly once into the planetary energy ledger",
     "observed": {
-      "consumedMJ": 0.008758301846683025,
-      "energyResidualMJ": 3.0174851417541504e-7
+      "consumedMJ": 0.000002744607627391815,
+      "energyResidualMJ": -3.8370490074157715e-7
     }
   },
   {
@@ -211,8 +212,8 @@
   {
     "name": "Physiological mortality attribution reconciles; time-scaled hazard composes",
     "observed": {
-      "temperature": 141884,
-      "oxygen": 1938,
+      "temperature": 138926,
+      "oxygen": 579,
       "pressure": 0,
       "other": 0,
       "monthlyHazard": 0.168
@@ -262,5 +263,76 @@
   {
     "name": "No offshore avian nurseries; invalid newborn placement rejected",
     "observed": true
+  },
+  {
+    "name": "Internal organ topology and explicit unresolved anatomy across all designs",
+    "observed": {
+      "bird": [
+        "Lungs + air sacs (avian analogue)",
+        "Closed, four-chambered heart (avian analogue)"
+      ],
+      "fish": [
+        "Gills (teleost analogue)",
+        "Closed, single circuit (teleost analogue)"
+      ],
+      "medusa": [
+        "Surface diffusion",
+        "Gastrovascular distribution, no heart"
+      ],
+      "worm": [
+        "Surface diffusion (nematode analogue)",
+        "Body fluid diffusion, no heart"
+      ],
+      "mysid": [
+        "Aquatic respiratory surfaces (mysid analogue)",
+        "Open circulation"
+      ],
+      "bivalve": [
+        "Mantle / gill surfaces (analogue)",
+        "Open circulation (molluscan analogue)"
+      ],
+      "original": [
+        "Unresolved respiratory anatomy",
+        "Unresolved transport anatomy"
+      ]
+    }
+  },
+  {
+    "name": "Respiratory extraction and internal transport independently limit oxygen delivery",
+    "observed": {
+      "normoxia": 1.65,
+      "hypoxia": 0.38571428571428573,
+      "transportCeiling": 1.65,
+      "highDemandFit": 0.825,
+      "newborn": 1.4849999999999999
+    }
+  },
+  {
+    "name": "Diet channel assimilation and stage-specific gut throughput are bounded",
+    "observed": {
+      "plant": 0.45,
+      "seed": 0.78,
+      "detritus": 0.25,
+      "animalPrey": 0.8,
+      "capacityMJPerMonth": 28.263116368459585
+    }
+  },
+  {
+    "name": "Gross ingestion equals assimilated energy plus returned digestive waste",
+    "observed": {
+      "grossMJ": 8629.134115064613,
+      "assimilatedMJ": 6730.7246097503985,
+      "wasteMJ": 1898.4095053142146,
+      "energyResidualMJ": -4.284083843231201e-8
+    }
+  },
+  {
+    "name": "Individual digestive transfers reconcile once with planetary stocks",
+    "observed": {
+      "grossMJ": 0.00005451990040228338,
+      "assimilatedMJ": 0.00004252552231365447,
+      "wasteMJ": 0.000011994378088466643,
+      "energyResidualMJ": 1.862645149230957e-9
+    }
   }
 ]
