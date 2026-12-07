@@ -1,0 +1,446 @@
+[
+  {
+    "id": "alipallium-auritum",
+    "lateral": [
+      357,
+      146
+    ],
+    "elevated": [
+      359,
+      338
+    ],
+    "parts": 9
+  },
+  {
+    "id": "alipallium-caudatum",
+    "lateral": [
+      411,
+      137
+    ],
+    "elevated": [
+      413,
+      345
+    ],
+    "parts": 8
+  },
+  {
+    "id": "alipallium-laciniatum",
+    "lateral": [
+      294,
+      142
+    ],
+    "elevated": [
+      296,
+      358
+    ],
+    "parts": 9
+  },
+  {
+    "id": "alipallium-pictum",
+    "lateral": [
+      280,
+      136
+    ],
+    "elevated": [
+      284,
+      354
+    ],
+    "parts": 9
+  },
+  {
+    "id": "alipallium-transversum",
+    "lateral": [
+      314,
+      142
+    ],
+    "elevated": [
+      317,
+      354
+    ],
+    "parts": 9
+  },
+  {
+    "id": "filistella-annulata",
+    "lateral": [
+      442,
+      28
+    ],
+    "elevated": [
+      442,
+      249
+    ],
+    "parts": 10
+  },
+  {
+    "id": "filistella-falcata",
+    "lateral": [
+      442,
+      30
+    ],
+    "elevated": [
+      442,
+      246
+    ],
+    "parts": 12
+  },
+  {
+    "id": "filistella-nodosa",
+    "lateral": [
+      442,
+      34
+    ],
+    "elevated": [
+      442,
+      247
+    ],
+    "parts": 10
+  },
+  {
+    "id": "filistella-palmata",
+    "lateral": [
+      442,
+      34
+    ],
+    "elevated": [
+      442,
+      246
+    ],
+    "parts": 10
+  },
+  {
+    "id": "filistella-setosa",
+    "lateral": [
+      442,
+      33
+    ],
+    "elevated": [
+      442,
+      214
+    ],
+    "parts": 11
+  },
+  {
+    "id": "hastipenna-bifurca",
+    "lateral": [
+      420,
+      92
+    ],
+    "elevated": [
+      439,
+      339
+    ],
+    "parts": 10
+  },
+  {
+    "id": "hastipenna-cristata",
+    "lateral": [
+      403,
+      107
+    ],
+    "elevated": [
+      430,
+      349
+    ],
+    "parts": 11
+  },
+  {
+    "id": "hastipenna-hamata",
+    "lateral": [
+      385,
+      106
+    ],
+    "elevated": [
+      412,
+      337
+    ],
+    "parts": 10
+  },
+  {
+    "id": "hastipenna-longipes",
+    "lateral": [
+      442,
+      120
+    ],
+    "elevated": [
+      442,
+      314
+    ],
+    "parts": 10
+  },
+  {
+    "id": "hastipenna-spatulata",
+    "lateral": [
+      442,
+      130
+    ],
+    "elevated": [
+      442,
+      317
+    ],
+    "parts": 10
+  },
+  {
+    "id": "litoricursor-cristatus",
+    "lateral": [
+      354,
+      202
+    ],
+    "elevated": [
+      357,
+      340
+    ],
+    "parts": 13
+  },
+  {
+    "id": "litoricursor-forcipifer",
+    "lateral": [
+      402,
+      196
+    ],
+    "elevated": [
+      405,
+      363
+    ],
+    "parts": 13
+  },
+  {
+    "id": "litoricursor-latimanus",
+    "lateral": [
+      338,
+      194
+    ],
+    "elevated": [
+      340,
+      345
+    ],
+    "parts": 13
+  },
+  {
+    "id": "litoricursor-longipes",
+    "lateral": [
+      265,
+      175
+    ],
+    "elevated": [
+      267,
+      330
+    ],
+    "parts": 14
+  },
+  {
+    "id": "litoricursor-remipes",
+    "lateral": [
+      290,
+      155
+    ],
+    "elevated": [
+      290,
+      336
+    ],
+    "parts": 14
+  },
+  {
+    "id": "noctipallium-auritum",
+    "lateral": [
+      376,
+      200
+    ],
+    "elevated": [
+      378,
+      350
+    ],
+    "parts": 9
+  },
+  {
+    "id": "noctipallium-barbatum",
+    "lateral": [
+      345,
+      198
+    ],
+    "elevated": [
+      345,
+      351
+    ],
+    "parts": 9
+  },
+  {
+    "id": "noctipallium-caudatum",
+    "lateral": [
+      366,
+      192
+    ],
+    "elevated": [
+      368,
+      356
+    ],
+    "parts": 9
+  },
+  {
+    "id": "noctipallium-cristatum",
+    "lateral": [
+      331,
+      196
+    ],
+    "elevated": [
+      331,
+      356
+    ],
+    "parts": 9
+  },
+  {
+    "id": "noctipallium-lobatum",
+    "lateral": [
+      309,
+      197
+    ],
+    "elevated": [
+      313,
+      371
+    ],
+    "parts": 9
+  },
+  {
+    "id": "silvavelum-pictum",
+    "lateral": [
+      442,
+      110
+    ],
+    "elevated": [
+      442,
+      280
+    ],
+    "parts": 15
+  },
+  {
+    "id": "tideglass-skimmer",
+    "lateral": [
+      442,
+      131
+    ],
+    "elevated": [
+      442,
+      309
+    ],
+    "parts": 11
+  },
+  {
+    "id": "velirana-cornuta",
+    "lateral": [
+      442,
+      132
+    ],
+    "elevated": [
+      442,
+      235
+    ],
+    "parts": 14
+  },
+  {
+    "id": "velirana-fimbriata",
+    "lateral": [
+      442,
+      158
+    ],
+    "elevated": [
+      442,
+      298
+    ],
+    "parts": 14
+  },
+  {
+    "id": "velirana-palmata",
+    "lateral": [
+      426,
+      158
+    ],
+    "elevated": [
+      426,
+      332
+    ],
+    "parts": 12
+  },
+  {
+    "id": "velirana-scutata",
+    "lateral": [
+      442,
+      163
+    ],
+    "elevated": [
+      442,
+      271
+    ],
+    "parts": 13
+  },
+  {
+    "id": "velirana-vocalis",
+    "lateral": [
+      442,
+      153
+    ],
+    "elevated": [
+      442,
+      262
+    ],
+    "parts": 14
+  },
+  {
+    "id": "vitritextala-caudata",
+    "lateral": [
+      375,
+      121
+    ],
+    "elevated": [
+      377,
+      354
+    ],
+    "parts": 15
+  },
+  {
+    "id": "vitritextala-cornuta",
+    "lateral": [
+      435,
+      133
+    ],
+    "elevated": [
+      442,
+      371
+    ],
+    "parts": 14
+  },
+  {
+    "id": "vitritextala-fenestrata",
+    "lateral": [
+      417,
+      125
+    ],
+    "elevated": [
+      419,
+      367
+    ],
+    "parts": 15
+  },
+  {
+    "id": "vitritextala-pectinata",
+    "lateral": [
+      387,
+      105
+    ],
+    "elevated": [
+      391,
+      358
+    ],
+    "parts": 15
+  },
+  {
+    "id": "vitritextala-serrata",
+    "lateral": [
+      441,
+      111
+    ],
+    "elevated": [
+      442,
+      335
+    ],
+    "parts": 15
+  }
+]
