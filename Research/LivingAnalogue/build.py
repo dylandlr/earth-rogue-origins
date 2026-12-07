@@ -34,4 +34,4 @@ scripts=[(R/n).read_text(encoding='utf-8') for n in ['worldgen.js','coupled-adap
 for x in scripts: assert '</script' not in x.lower()
 css=(R/'habitat.css').read_text(encoding='utf-8')
 html=(R/'index.html').read_text(encoding='utf-8').replace('<!--HABITAT_CSS-->','<style>'+css+'</style>').replace('<!--SCRIPTS-->','\n'.join('<script type="text/plain" data-runtime>'+s+'</script>' for s in scripts)).replace('<!--PAYLOAD-->',base64.b64encode(gzip.compress(raw,compresslevel=9,mtime=0)).decode())
-out=R.parent/'Earth-Rogue-Origins-Functional-Anatomy.html';out.write_text(html,encoding='utf-8');print(out,len(html),len(raw),len(payload['catalog'])+len(payload['vertical']['plans']))
+out=R.parent/'Earth-Rogue-Origins-Refined-Lateral-Anatomy.html';out.write_text(html,encoding='utf-8');print(out,len(html),len(raw),len(payload['catalog'])+len(payload['vertical']['plans']))
