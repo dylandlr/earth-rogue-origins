@@ -1,0 +1,13 @@
+{
+  "direct_launch_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/Earth-Rogue-Origins-Living-Analogue.html",
+  "launch": "set_content",
+  "founders": true,
+  "resident_observation": true,
+  "introduce_deep": true,
+  "return_survivors": true,
+  "day30": "666,316",
+  "resource_audit": 1.6763806343078613e-07,
+  "checkpoint_restore": true,
+  "unresolved_age_guard": true,
+  "uncaught_errors": []
+}
