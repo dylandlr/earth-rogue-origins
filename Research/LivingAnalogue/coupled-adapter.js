@@ -23,7 +23,7 @@ function create(A,data){
    const forest=/forest|mangrove/i.test(eco?.[1]||'');
    return {...c,i,relief:h,reliefOK,climateOK,usable:reliefOK&&climateOK,reason,rockName:rock,ecoregion:eco,wet,capacity:land&&forest&&reliefOK&&climateOK?Math.max(prod,.47+.22*wet):prod,woody:land&&forest&&reliefOK&&climateOK?.46+.26*wet:0,litter:reliefOK&&climateOK?.13:0,nutrientIndex:reliefOK&&climateOK?.67:0};
   });
-  return {schema:'ero/coupled-analogue/1',ageMa:age,seed,mode,day:0,warming:0,rainMultiplier:1,cells,provenance:{...source.provenance,relief:"Source ETOPO5/PaleoDEM relief retained unchanged; sign-inconsistent cells disabled",ecology:"Regeneration potential plus shared stratified resource ledger; scenario units, not empirical biomass"}};
+  return {schema:'ero/coupled-analogue/1',ageMa:age,seed,mode,day:0,warming:0,rainMultiplier:1,cells,provenance:{...source.provenance,relief:"Source ETOPO5/PaleoDEM relief retained unchanged; sign-inconsistent cells disabled",ecology:"Vegetation potential plus a dimensioned, experimental stratified energy ledger; not observed biomass"}};
  }
  function coast(p,i){const x=i%W,r=i-x;return [r+(x+W-1)%W,r+(x+1)%W,i-W,i+W].some(j=>j>=0&&j<N&&p.cells[j].medium!==p.cells[i].medium);}
  function describe(p,lat,lon){const i=cell(lat,lon),c=p.cells[i],land=c.medium==='land',m=month(p.day),temp=c.temperatures[m],rain=c.precipitation[m],shelf=coast(p,i),patch=land?(c.woody>.3?2:c.wet<.32||temp<2?0:1):shelf?4:c.relief>=-200?6:7;
