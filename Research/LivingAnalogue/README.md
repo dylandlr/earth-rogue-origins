@@ -229,3 +229,95 @@ Rounded means; all 1,104 design labels are represented at day 90 for each run. `
 The 37 original-dorsal designs now use a component-guided textured relief with closed dorsal/ventral surfaces, inferred ventral pigment, an appendage pose field, and tucked three-pair legs for Vitritextala. The 104 existing dorsal assets and 67 authored lateral assets are byte-identical; no environmental, ecological or biological plan data changed. The 1,000 procedural designs use a shared inferred wing/pectoral-fin pose, fixed 3-D surface landmarks and rounded edge-on membranes. Elevated profiles help inspect occluded features, but these are still inferred illustrations, not validated 3-D anatomy.
 
 Reproduce from the original local data.json and Coupled World HTML: `python refine_lateral.py BASE_DATA.json Earth-Rogue-Origins-Coupled-World.html data.json`, then `python build.py`. Requires Python numpy, scipy, Pillow and numba. Run `node validate_projections.cjs` then `python validate_assets.py BASE_DATA.json` (lxml, cairosvg). The output NDJSON and image assets are generated locally, not redistributed on GitHub. All 33 engine regressions and the regular Chromium habitat interaction tests passed. All 245 raster assets decoded and 2,000 procedural SVGs parsed; a stratified 78-view raster sample passed. The exhaustive Chromium decode timed out; the regular browser tests passed via set_content, not direct file navigation. Prior checkpoints remain compatible because engine and underlying plan data did not change.
+
+
+## v10 — Regulatory Morphogenesis research lab
+
+The v9 planetary engine, diploid checkpoint schema, reference data and anatomical
+sprites are unchanged. This release adds an independently accounted developmental
+experiment reachable from the main dashboard or from a selected creature in the
+vertical habitat. The second entry copies the actual individual's genotype and
+uses its local modeled oxygen availability relative to its scenario reference;
+missing oxygen defaults to the nominal laboratory condition. Neither entry alters
+planetary headcount, biomass, anatomy or fitness. Development Lab.html in the
+offline distribution is a small stand-alone experiment with no planetary data.
+
+### Reproduce
+
+    node test.cjs
+    node test-development.cjs
+    node compare-development.cjs
+    python build_offline.py
+    python test_offline.py
+
+The comparative script writes development-comparison.json (full histories),
+development-summary.json (committed compact endpoints), and local display
+snapshots. Full histories and snapshots are included in the offline development
+kit, rather than in the public source branch. Keep data.json and generated asset bundles outside public Git pending
+redistribution-license review. No previous Unity GRN source is required; this is
+a new hand-parameterized recurrent regulatory lattice, not a trained NCA or a
+port of an earlier Unity network.
+
+### Model and provenance
+
+A 41 × 41 lattice starts with one cell, a finite substrate field, no organizer
+signal, and one v9 diploid genotype shared by descendants. Three pairs of loci
+(respiration, transport, assimilation) bias the exchange, transport and digestive
+programs; the thermal loci are displayed but not used in this subsystem. Four
+bounded gene expression channels update from previous expression, local neighbor
+expression, density, environmental oxygen/food gradients, and a diffusing,
+decaying organizer signal. Self-activation and cross-inhibition are controlled
+by a switch. A cell's dominant expression above threshold after a minimum age
+assigns an illustrative fate, otherwise progenitor. The environmental gradients
+are imposed experimental boundary conditions; a final body silhouette or spatial
+cell-type map is not prescribed.
+
+Material is conserved: initial substrate + initial cell biomass + initial reserve
+= remaining substrate + living cell biomass + reserve + cumulative waste. Units
+are dimensionless material equivalents, not joules or molecular mass. Substrate
+diffusion is symmetric with no-flux boundaries. Maintenance transfers reserves
+to a waste ledger. Local oxygen adequacy limits uptake and proliferation; it is
+a supply proxy, not oxygen mass conservation. Division creates one neighboring
+cell by spending one material unit, then sharing the remaining reserve. Dead or
+ablated cells return biomass and reserves to waste. No waste recycling, true
+vascular mass flow, adhesion mechanics, tissue-level homeostasis, apoptosis
+regulation, validated developmental timings, real gene identities, or 3D organ
+geometry are implemented. No de novo organisms are added to the 1,104 design
+catalog. No claim of learned GRN weights, exact biology, or validated organ
+function. The support fate has no mechanical role yet.
+
+Mechanistic references (not parameter calibration):
+- Kicheva & Briscoe, Control of Tissue Development by Morphogens (2023),
+  https://doi.org/10.1146/annurev-cellbio-020823-011522.
+- Mordvintsev et al., Growing Neural Cellular Automata (2020),
+  https://doi.org/10.23915/distill.00023.
+
+### Results
+
+43 inherited engine checks and 9 developmental checks passed. The browser test
+loaded all 1,104 designs, initialized one million founders, advanced the existing
+planet, and verified the laboratory in isolation and when opened from a real
+reserved individual (copied genotype and unchanged population), intervention
+controls, and checkpoint restoration. Managed Chromium blocks file:// navigation;
+the fallback test inlines the exact packaged scripts and CSS. Actual Windows
+launcher execution and native ChatGPT preview are not verified.
+
+33 matched developmental runs (11 conditions × 3 seeds, 200 ticks) and three
+matched lesion/sham pairs are saved in development-comparison.json. The derived
+genotype averaged 270.67 cells: 25.33 progenitors, 79.67 exchange, 37.33 transport,
+109 digestion and 19.33 support. Disabling organizer signaling removed the
+transport fate in all three seeds; removing individual genes removes their target
+fates and changes other fate distributions. This is model-internal causal evidence,
+not a biological gene knockout prediction. Hypoxia (0.3 normalized oxygen) averaged
+72.67 cells; anoxia produced no divisions and no surviving cells at tick 200.
+Maximum absolute material residual in the comparison was 3.55e-11 scenario units.
+
+Limitations / counterexamples: the baseline tissue expands into a sparse ring
+as core substrate is depleted, and shows considerable cell turnover. Lesion/sham
+runs show poor restoration of local occupancy (0–1 cells in the damaged patch by
+200 ticks; sham patches also depleted to zero). Aggregate population recovery is
+not evidence of regeneration. Removing support increased total headcount in
+these experiments: faster proliferation does not demonstrate greater functionality.
+The next milestone is conserved cell-to-cell resource relay, stable tissue
+connectivity and mechanical homeostasis, followed by phenotype/geometry coupling
+and only then organism-level selection on developmental programs.
