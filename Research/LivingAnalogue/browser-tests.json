@@ -1,11 +1,14 @@
 {
-  "direct_launch_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/earth_diploid/Diploid-Evolution-Offline/index.html",
+  "direct_launch_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/earth_morphogenesis/Regulatory-Morphogenesis-Offline/index.html",
   "launch": "set_content with exact packaged runtime scripts",
+  "development_lab": true,
+  "development_interventions": true,
   "founders": true,
   "resident_observation": true,
   "introduce_deep": true,
   "organ_inspection": true,
   "genetic_inspection": true,
+  "development_from_observed_genotype": true,
   "return_survivors": true,
   "day30": "676,688",
   "diploid_ledger": true,
@@ -13,5 +16,6 @@
   "newborn_stage_observation": true,
   "checkpoint_restore": true,
   "unresolved_age_guard": true,
+  "standalone_development_html": true,
   "uncaught_errors": []
 }
