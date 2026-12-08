@@ -1,0 +1,891 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "summary": [
+    {
+      "name": "derived",
+      "living": 270.6666666666667,
+      "counts": [
+        25.333333333333332,
+        79.66666666666667,
+        37.333333333333336,
+        109,
+        19.333333333333332
+      ],
+      "births": 688.6666666666666,
+      "deaths": 419,
+      "exchangeTransportContacts": 14.666666666666666,
+      "transportInterior": 12,
+      "meanGenes": [
+        0.5802922768688519,
+        0.3922163821062979,
+        0.6754655668857428,
+        0.45253767693683256
+      ]
+    },
+    {
+      "name": "ancestral",
+      "living": 261,
+      "counts": [
+        21.333333333333332,
+        43,
+        0,
+        25.666666666666668,
+        171
+      ],
+      "births": 580,
+      "deaths": 320,
+      "exchangeTransportContacts": 0,
+      "transportInterior": 0,
+      "meanGenes": [
+        0.3474798736859983,
+        0.15805049451877212,
+        0.32486222011839133,
+        0.6440965170562977
+      ]
+    },
+    {
+      "name": "heterozygous",
+      "living": 273.6666666666667,
+      "counts": [
+        25.666666666666668,
+        72.33333333333333,
+        2.3333333333333335,
+        70,
+        103.33333333333333
+      ],
+      "births": 671.6666666666666,
+      "deaths": 399,
+      "exchangeTransportContacts": 0,
+      "transportInterior": 1,
+      "meanGenes": [
+        0.46545581149337817,
+        0.25723202872296175,
+        0.516530376076374,
+        0.5487588052576626
+      ]
+    },
+    {
+      "name": "exchange-KO",
+      "living": 284.6666666666667,
+      "counts": [
+        26.333333333333332,
+        0,
+        56.666666666666664,
+        169,
+        32.666666666666664
+      ],
+      "births": 687,
+      "deaths": 403.3333333333333,
+      "exchangeTransportContacts": 0,
+      "transportInterior": 11.333333333333334,
+      "meanGenes": [
+        0,
+        0.4753783324569068,
+        0.715129509119352,
+        0.5328171109864724
+      ]
+    },
+    {
+      "name": "transport-KO",
+      "living": 233.66666666666666,
+      "counts": [
+        20.333333333333332,
+        80.66666666666667,
+        0,
+        76.66666666666667,
+        56
+      ],
+      "births": 561.6666666666666,
+      "deaths": 329,
+      "exchangeTransportContacts": 0,
+      "transportInterior": 0,
+      "meanGenes": [
+        0.6599038720873863,
+        0,
+        0.6811233109111557,
+        0.5462699934758958
+      ]
+    },
+    {
+      "name": "digestion-KO",
+      "living": 281.3333333333333,
+      "counts": [
+        26,
+        148.66666666666666,
+        76,
+        0,
+        30.666666666666668
+      ],
+      "births": 698,
+      "deaths": 417.6666666666667,
+      "exchangeTransportContacts": 43,
+      "transportInterior": 17.666666666666668,
+      "meanGenes": [
+        0.6491822413712898,
+        0.49444232587676035,
+        0,
+        0.5469578374818828
+      ]
+    },
+    {
+      "name": "support-KO",
+      "living": 307,
+      "counts": [
+        31,
+        97.33333333333333,
+        62.333333333333336,
+        116.33333333333333,
+        0
+      ],
+      "births": 755.6666666666666,
+      "deaths": 449.6666666666667,
+      "exchangeTransportContacts": 40,
+      "transportInterior": 22.666666666666668,
+      "meanGenes": [
+        0.6270762707529365,
+        0.47667474256037856,
+        0.7151340263631903,
+        0
+      ]
+    },
+    {
+      "name": "no-feedback",
+      "living": 271.6666666666667,
+      "counts": [
+        27.666666666666668,
+        79.66666666666667,
+        34.666666666666664,
+        118.66666666666667,
+        11
+      ],
+      "births": 729.6666666666666,
+      "deaths": 459,
+      "exchangeTransportContacts": 16.333333333333332,
+      "transportInterior": 8.333333333333334,
+      "meanGenes": [
+        0.6641802867723879,
+        0.5395262320483191,
+        0.7418313217580418,
+        0.5799860334172449
+      ]
+    },
+    {
+      "name": "no-organizer",
+      "living": 238.66666666666666,
+      "counts": [
+        20.333333333333332,
+        66.33333333333333,
+        0,
+        66,
+        86
+      ],
+      "births": 619,
+      "deaths": 381.3333333333333,
+      "exchangeTransportContacts": 0,
+      "transportInterior": 0,
+      "meanGenes": [
+        0.5743886165104494,
+        0.19975445995867447,
+        0.6619791220374641,
+        0.6585808023421847
+      ]
+    },
+    {
+      "name": "hypoxia",
+      "living": 72.66666666666667,
+      "counts": [
+        4.333333333333333,
+        0,
+        38.666666666666664,
+        28.666666666666668,
+        1
+      ],
+      "births": 96,
+      "deaths": 24.333333333333332,
+      "exchangeTransportContacts": 0,
+      "transportInterior": 17.666666666666668,
+      "meanGenes": [
+        0.20645563858629498,
+        0.6939007267804431,
+        0.7014626817816362,
+        0.4722057353275895
+      ]
+    },
+    {
+      "name": "anoxia",
+      "living": 0,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "births": 0,
+      "deaths": 1,
+      "exchangeTransportContacts": 0,
+      "transportInterior": 0,
+      "meanGenes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "maxResidual": 3.54702933691442e-11,
+  "conditions": [
+    {
+      "name": "derived",
+      "options": {
+        "genotype": 15
+      }
+    },
+    {
+      "name": "ancestral",
+      "options": {
+        "genotype": 0
+      }
+    },
+    {
+      "name": "heterozygous",
+      "options": {
+        "genotype": 32641
+      }
+    },
+    {
+      "name": "exchange-KO",
+      "options": {
+        "genotype": 15,
+        "knockout": 0
+      }
+    },
+    {
+      "name": "transport-KO",
+      "options": {
+        "genotype": 15,
+        "knockout": 1
+      }
+    },
+    {
+      "name": "digestion-KO",
+      "options": {
+        "genotype": 15,
+        "knockout": 2
+      }
+    },
+    {
+      "name": "support-KO",
+      "options": {
+        "genotype": 15,
+        "knockout": 3
+      }
+    },
+    {
+      "name": "no-feedback",
+      "options": {
+        "genotype": 15,
+        "regulation": false
+      }
+    },
+    {
+      "name": "no-organizer",
+      "options": {
+        "genotype": 15,
+        "signals": false
+      }
+    },
+    {
+      "name": "hypoxia",
+      "options": {
+        "genotype": 15,
+        "oxygen": 0.3
+      }
+    },
+    {
+      "name": "anoxia",
+      "options": {
+        "genotype": 15,
+        "oxygen": 0
+      }
+    }
+  ],
+  "endpoints": [
+    {
+      "seed": 42,
+      "name": "derived",
+      "counts": [
+        29,
+        75,
+        49,
+        109,
+        16
+      ],
+      "living": 278,
+      "births": 679,
+      "deaths": 402
+    },
+    {
+      "seed": 42,
+      "name": "ancestral",
+      "counts": [
+        14,
+        42,
+        0,
+        26,
+        172
+      ],
+      "living": 254,
+      "births": 571,
+      "deaths": 318
+    },
+    {
+      "seed": 42,
+      "name": "heterozygous",
+      "counts": [
+        20,
+        78,
+        1,
+        73,
+        92
+      ],
+      "living": 264,
+      "births": 654,
+      "deaths": 391
+    },
+    {
+      "seed": 42,
+      "name": "exchange-KO",
+      "counts": [
+        21,
+        0,
+        60,
+        171,
+        22
+      ],
+      "living": 274,
+      "births": 668,
+      "deaths": 395
+    },
+    {
+      "seed": 42,
+      "name": "transport-KO",
+      "counts": [
+        19,
+        81,
+        0,
+        91,
+        59
+      ],
+      "living": 250,
+      "births": 577,
+      "deaths": 328
+    },
+    {
+      "seed": 42,
+      "name": "digestion-KO",
+      "counts": [
+        20,
+        128,
+        63,
+        0,
+        37
+      ],
+      "living": 248,
+      "births": 671,
+      "deaths": 424
+    },
+    {
+      "seed": 42,
+      "name": "support-KO",
+      "counts": [
+        36,
+        87,
+        56,
+        115,
+        0
+      ],
+      "living": 294,
+      "births": 731,
+      "deaths": 438
+    },
+    {
+      "seed": 42,
+      "name": "no-feedback",
+      "counts": [
+        26,
+        86,
+        46,
+        117,
+        12
+      ],
+      "living": 287,
+      "births": 756,
+      "deaths": 470
+    },
+    {
+      "seed": 42,
+      "name": "no-organizer",
+      "counts": [
+        14,
+        69,
+        0,
+        67,
+        85
+      ],
+      "living": 235,
+      "births": 620,
+      "deaths": 386
+    },
+    {
+      "seed": 42,
+      "name": "hypoxia",
+      "counts": [
+        5,
+        0,
+        41,
+        26,
+        1
+      ],
+      "living": 73,
+      "births": 94,
+      "deaths": 22
+    },
+    {
+      "seed": 42,
+      "name": "anoxia",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "living": 0,
+      "births": 0,
+      "deaths": 1
+    },
+    {
+      "seed": 43,
+      "name": "derived",
+      "counts": [
+        22,
+        85,
+        41,
+        102,
+        10
+      ],
+      "living": 260,
+      "births": 690,
+      "deaths": 431
+    },
+    {
+      "seed": 43,
+      "name": "ancestral",
+      "counts": [
+        25,
+        48,
+        0,
+        26,
+        162
+      ],
+      "living": 261,
+      "births": 588,
+      "deaths": 328
+    },
+    {
+      "seed": 43,
+      "name": "heterozygous",
+      "counts": [
+        30,
+        75,
+        3,
+        67,
+        106
+      ],
+      "living": 281,
+      "births": 679,
+      "deaths": 399
+    },
+    {
+      "seed": 43,
+      "name": "exchange-KO",
+      "counts": [
+        27,
+        0,
+        63,
+        155,
+        37
+      ],
+      "living": 282,
+      "births": 680,
+      "deaths": 399
+    },
+    {
+      "seed": 43,
+      "name": "transport-KO",
+      "counts": [
+        22,
+        95,
+        0,
+        65,
+        57
+      ],
+      "living": 239,
+      "births": 540,
+      "deaths": 302
+    },
+    {
+      "seed": 43,
+      "name": "digestion-KO",
+      "counts": [
+        28,
+        161,
+        74,
+        0,
+        29
+      ],
+      "living": 292,
+      "births": 710,
+      "deaths": 419
+    },
+    {
+      "seed": 43,
+      "name": "support-KO",
+      "counts": [
+        33,
+        108,
+        68,
+        108,
+        0
+      ],
+      "living": 317,
+      "births": 760,
+      "deaths": 444
+    },
+    {
+      "seed": 43,
+      "name": "no-feedback",
+      "counts": [
+        31,
+        82,
+        22,
+        114,
+        10
+      ],
+      "living": 259,
+      "births": 713,
+      "deaths": 455
+    },
+    {
+      "seed": 43,
+      "name": "no-organizer",
+      "counts": [
+        23,
+        57,
+        0,
+        61,
+        86
+      ],
+      "living": 227,
+      "births": 585,
+      "deaths": 359
+    },
+    {
+      "seed": 43,
+      "name": "hypoxia",
+      "counts": [
+        4,
+        0,
+        37,
+        30,
+        1
+      ],
+      "living": 72,
+      "births": 96,
+      "deaths": 25
+    },
+    {
+      "seed": 43,
+      "name": "anoxia",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "living": 0,
+      "births": 0,
+      "deaths": 1
+    },
+    {
+      "seed": 44,
+      "name": "derived",
+      "counts": [
+        25,
+        79,
+        22,
+        116,
+        32
+      ],
+      "living": 274,
+      "births": 697,
+      "deaths": 424
+    },
+    {
+      "seed": 44,
+      "name": "ancestral",
+      "counts": [
+        25,
+        39,
+        0,
+        25,
+        179
+      ],
+      "living": 268,
+      "births": 581,
+      "deaths": 314
+    },
+    {
+      "seed": 44,
+      "name": "heterozygous",
+      "counts": [
+        27,
+        64,
+        3,
+        70,
+        112
+      ],
+      "living": 276,
+      "births": 682,
+      "deaths": 407
+    },
+    {
+      "seed": 44,
+      "name": "exchange-KO",
+      "counts": [
+        31,
+        0,
+        47,
+        181,
+        39
+      ],
+      "living": 298,
+      "births": 713,
+      "deaths": 416
+    },
+    {
+      "seed": 44,
+      "name": "transport-KO",
+      "counts": [
+        20,
+        66,
+        0,
+        74,
+        52
+      ],
+      "living": 212,
+      "births": 568,
+      "deaths": 357
+    },
+    {
+      "seed": 44,
+      "name": "digestion-KO",
+      "counts": [
+        30,
+        157,
+        91,
+        0,
+        26
+      ],
+      "living": 304,
+      "births": 713,
+      "deaths": 410
+    },
+    {
+      "seed": 44,
+      "name": "support-KO",
+      "counts": [
+        24,
+        97,
+        63,
+        126,
+        0
+      ],
+      "living": 310,
+      "births": 776,
+      "deaths": 467
+    },
+    {
+      "seed": 44,
+      "name": "no-feedback",
+      "counts": [
+        26,
+        71,
+        36,
+        125,
+        11
+      ],
+      "living": 269,
+      "births": 720,
+      "deaths": 452
+    },
+    {
+      "seed": 44,
+      "name": "no-organizer",
+      "counts": [
+        24,
+        73,
+        0,
+        70,
+        87
+      ],
+      "living": 254,
+      "births": 652,
+      "deaths": 399
+    },
+    {
+      "seed": 44,
+      "name": "hypoxia",
+      "counts": [
+        4,
+        0,
+        38,
+        30,
+        1
+      ],
+      "living": 73,
+      "births": 98,
+      "deaths": 26
+    },
+    {
+      "seed": 44,
+      "name": "anoxia",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "living": 0,
+      "births": 0,
+      "deaths": 1
+    }
+  ],
+  "lesions": [
+    {
+      "seed": 42,
+      "removed": 18,
+      "history": [
+        {
+          "tick": 100,
+          "lesion": 0,
+          "sham": 18
+        },
+        {
+          "tick": 120,
+          "lesion": 2,
+          "sham": 13
+        },
+        {
+          "tick": 140,
+          "lesion": 4,
+          "sham": 7
+        },
+        {
+          "tick": 160,
+          "lesion": 3,
+          "sham": 1
+        },
+        {
+          "tick": 180,
+          "lesion": 1,
+          "sham": 1
+        },
+        {
+          "tick": 200,
+          "lesion": 1,
+          "sham": 0
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "removed": 20,
+      "history": [
+        {
+          "tick": 100,
+          "lesion": 0,
+          "sham": 20
+        },
+        {
+          "tick": 120,
+          "lesion": 3,
+          "sham": 8
+        },
+        {
+          "tick": 140,
+          "lesion": 2,
+          "sham": 6
+        },
+        {
+          "tick": 160,
+          "lesion": 1,
+          "sham": 2
+        },
+        {
+          "tick": 180,
+          "lesion": 1,
+          "sham": 1
+        },
+        {
+          "tick": 200,
+          "lesion": 0,
+          "sham": 0
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "removed": 21,
+      "history": [
+        {
+          "tick": 100,
+          "lesion": 0,
+          "sham": 21
+        },
+        {
+          "tick": 120,
+          "lesion": 3,
+          "sham": 18
+        },
+        {
+          "tick": 140,
+          "lesion": 4,
+          "sham": 12
+        },
+        {
+          "tick": 160,
+          "lesion": 4,
+          "sham": 8
+        },
+        {
+          "tick": 180,
+          "lesion": 3,
+          "sham": 1
+        },
+        {
+          "tick": 200,
+          "lesion": 1,
+          "sham": 0
+        }
+      ]
+    }
+  ]
+}
