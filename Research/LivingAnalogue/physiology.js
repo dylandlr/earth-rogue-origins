@@ -21,7 +21,7 @@ function profile(p,a,d){const h=p.habitat,o=a?.observed,water=h.medium==='water'
 }
 function attach(plans,anchors,d){for(const p of plans)p.physiology=profile(p,Number.isInteger(p.anchor)?anchors?.[p.anchor]:null,d);return plans;}
 function score(p,ph,g=0,z=null){const t=p.physiology||profile(p,null,null),water=p.habitat.medium==='water';if(!ph||ph.medium!==(water?'water':'air'))return {fit:0,temperature:0,oxygen:0,pressure:0,unknown:true,optimum:t.centre};
- const optimum=t.centre+((g&1)?1:-1)*t.genotypeOffset;
+ const G=typeof module==='object'&&module.exports?require('./genetics.js'):globalThis.EcoGenetics;const optimum=t.centre+G.profile(g).thermal*t.genotypeOffset;
  const temperature=finite(ph.temperature_C)?1/(1+((ph.temperature_C-optimum)/t.width)**2):1;
  const o=water?ph.oxygen_mg_L:ph.oxygen_kPa,oxygen=finite(o)?clamp(o/t.oxygenMin,0,1):1;
  // Occurrence is a soft evidence penalty only outside its bounds; geometric envelope remains a separate guard.
