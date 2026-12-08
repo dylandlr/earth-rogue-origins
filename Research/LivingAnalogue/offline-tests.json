@@ -1,0 +1,15 @@
+{
+  "local_script_files": 14,
+  "index_bytes": 9923,
+  "direct_launch_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/ero_offline_fix/Heritable-Anatomy-Offline/index.html",
+  "launch": "set_content (same classic scripts inlined; file navigation policy-blocked)",
+  "ages": 111,
+  "founders": 1000000,
+  "designs": 1104,
+  "resident_observation": true,
+  "genetics_inspection": true,
+  "day30_population": "676,638",
+  "resource_residual": -3.5390257835388184e-07,
+  "uncaught_errors": [],
+  "passed": true
+}
