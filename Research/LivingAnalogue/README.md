@@ -1,3 +1,33 @@
+# Earth: Rogue Origins — Heritable Anatomy (v8)
+
+This release continues Refined Lateral Anatomy, preserving the original 1,104 body designs, sprites, data and ecosystem features. It is a browser research runtime, not a Unity port.
+
+## Run and reproduce
+
+Open `Earth-Rogue-Origins-Heritable-Anatomy.html` in Chrome or Edge. To rebuild from the offline kit, run `python build.py` in `source/`; run `node test.cjs`, `node compare-genetics.cjs`, and optionally `python browser.py` (Playwright with Chromium). The browser test falls back to set_content because file navigation is blocked by the test environment. The bundled `data.json` is excluded from public Git pending redistribution review. Older checkpoints are intentionally rejected; reseed for the new 16-state genotype representation.
+
+## Experimental genetic model
+
+Four binary loci encode temperature preference, respiratory extraction, internal delivery, and digestive assimilation. The last three increase capacities by 30%, 30%, and 15% respectively, with 12%, 12%, and 8% additive maintenance penalties. Assimilation is capped at 95%; none of these numerical coefficients is an empirical allelic effect. Parent genotype is retained except for stochastic-rounded 1% of newborns, allocated across one-bit flips. There is no recombination, diploidy, sex, gene regulatory network, individual genome sequence, genetic change in external geometry, or speciation. This is a bounded multilocus model, not a fully polygenic architecture.
+
+Genotype persists in the sparse planetary cohort key, newborn inheritance, vertical and horizontal movement, life-stage transitions, local reservation, and checkpoints. The observer uses the same physiology, assimilation and maintenance coefficients; local energy reserves and monthly cohort rationing remain different abstractions. Baseline founders and new introductions carry only original thermal alleles by default; enhanced organ alleles arise via mutation or controlled fixture initialization. Global ledger reports variant count and allele frequencies; individual inspector displays its genotype and trait modifiers. The 16-state limit prevents unbounded combinatorial genotype expansion.
+
+Scarce shared-resource allocation uses maintenance-normalized weights and caps all claims at requested gross intake, with exact stock reconciliation. This does not claim empirical foraging competitiveness or a complete food-web model. It corrects the previous demand-proportional subsidy to costly traits; reproduction demand, prey availability and other claim inputs may still affect allocation. See `genetics.js` for the capped allocation formula. A capacity benefit may saturate at rest, even while its maintenance cost persists. Organ respiratory and delivery constraints remain dimensionless modeled relative capacities.
+
+## Verification
+
+38 engine checks passed, including all 33 retained checks, 16-state key uniqueness and local reservation round-trip, mutation count conservation, heritable organ effects, emergence of variants and demand-capped food allocation. Browser tests passed with zero uncaught errors, including inspection of inherited traits, one-million founders, deep-water introductions, newborn observation and checkpoint restoration. Native ChatGPT preview and file:// launch were not verified. Data SHA-256 unchanged from the previous kit: `e29c16b1e3501f1f3caf5dc7ae98b43ed22b93cba6d43fa9a9dc7c522256723e`.
+
+`compare-genetics.cjs` runs 12 controlled 90-day trials: three world seeds × two oxygen levels (5 and 21 kPa, experimental overrides for atmospheric oxygen) × two sampled areas (1 and 100 ha). Each trial starts with 2,000 adult Coturnix coturnix-inspired morphotypes in a resolved terrestrial cell, half baseline and half enhanced respiratory allele. Predation is disabled. The final adult respiratory allele frequencies (three-seed means) are 53.455%, 53.642%, 48.945%, and 50.009% for 5 kPa/1 ha, 5 kPa/100 ha, 21 kPa/1 ha, and 21 kPa/100 ha respectively. The adult counts include maturation, not individually tracked founders. Largest absolute full energy accounting residual in these runs: 0.0003190041 MJ; relative ledger tolerance used at large stock sizes. This is verification of selection under an imposed environment, not validation against real quail survival. A prior draft of this experiment showed essentially no normoxic scarcity penalty because of the resource claim subsidy; the corrected implementation and results replace that draft. Full-million multi-seed long-run tests are not performed for this release. Refined assets remain byte-identical.
+
+## Next milestone
+
+Calibrate empirical productivity and oxygen, model diploid quantitative inheritance with recombination, and integrate anatomical development with genetic regulatory rules. Evaluate population health using age structure, biomass, diversity, and selection under independently measured environmental data.
+
+---
+
+## Previous release documentation (historical)
+
 # Earth: Rogue Origins — Functional Anatomy (v7)
 
 This release adds group-informed functional respiratory, transport, and digestive profiles to the v6 stage-structured planetary research runtime. It retains all 1,104 designs and the existing environmental data. It is not an anatomical reconstruction of internal organs, a calibrated physiological model, or a change to the Unity game.
