@@ -1,0 +1,289 @@
+[
+  {
+    "name": "Single founder, fixed genetic identity, valid configuration",
+    "observed": {
+      "living": 1,
+      "genotype": 32641
+    }
+  },
+  {
+    "name": "Seed reproducibility and non-identical stochastic trajectories",
+    "observed": {
+      "seed42": [
+        29,
+        75,
+        49,
+        109,
+        16
+      ],
+      "seed43": [
+        22,
+        85,
+        41,
+        102,
+        10
+      ]
+    }
+  },
+  {
+    "name": "Finite substrate, unique cell IDs, conservation at every tick",
+    "observed": {
+      "living": 261,
+      "births": 866,
+      "deaths": 606,
+      "maxMaterialResidual": 2.091837814077735e-11
+    }
+  },
+  {
+    "name": "Derived respiration dosage affects early exchange gene expression",
+    "observed": {
+      "dosage": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expression": [
+        0.42876829596454713,
+        0.45880784899281046,
+        0.4836188359131266,
+        0.5033347558241905,
+        0.5185264203820339
+      ]
+    }
+  },
+  {
+    "name": "Differentiation without a prescribed outline and explicit spatial enrichment",
+    "observed": [
+      {
+        "seed": 42,
+        "counts": [
+          29,
+          75,
+          49,
+          109,
+          16
+        ],
+        "exchangeBoundary": 75,
+        "expectedExchangeBoundary": 69.87410071942446,
+        "transportInterior": 11,
+        "expectedTransportInterior": 3.348920863309352
+      },
+      {
+        "seed": 43,
+        "counts": [
+          22,
+          85,
+          41,
+          102,
+          10
+        ],
+        "exchangeBoundary": 85,
+        "expectedExchangeBoundary": 78.78846153846153,
+        "transportInterior": 16,
+        "expectedTransportInterior": 2.996153846153846
+      },
+      {
+        "seed": 44,
+        "counts": [
+          25,
+          79,
+          22,
+          116,
+          32
+        ],
+        "exchangeBoundary": 78,
+        "expectedExchangeBoundary": 74.38686131386861,
+        "transportInterior": 9,
+        "expectedTransportInterior": 1.2846715328467153
+      }
+    ]
+  },
+  {
+    "name": "Knockouts disable their target fate and affect non-target fate distributions",
+    "observed": [
+      {
+        "seed": 42,
+        "target": "Exchange",
+        "living": 274,
+        "counts": [
+          21,
+          0,
+          60,
+          171,
+          22
+        ]
+      },
+      {
+        "seed": 42,
+        "target": "Transport",
+        "living": 250,
+        "counts": [
+          19,
+          81,
+          0,
+          91,
+          59
+        ]
+      },
+      {
+        "seed": 42,
+        "target": "Digestion",
+        "living": 248,
+        "counts": [
+          20,
+          128,
+          63,
+          0,
+          37
+        ]
+      },
+      {
+        "seed": 42,
+        "target": "Support",
+        "living": 294,
+        "counts": [
+          36,
+          87,
+          56,
+          115,
+          0
+        ]
+      },
+      {
+        "seed": 43,
+        "target": "Exchange",
+        "living": 282,
+        "counts": [
+          27,
+          0,
+          63,
+          155,
+          37
+        ]
+      },
+      {
+        "seed": 43,
+        "target": "Transport",
+        "living": 239,
+        "counts": [
+          22,
+          95,
+          0,
+          65,
+          57
+        ]
+      },
+      {
+        "seed": 43,
+        "target": "Digestion",
+        "living": 292,
+        "counts": [
+          28,
+          161,
+          74,
+          0,
+          29
+        ]
+      },
+      {
+        "seed": 43,
+        "target": "Support",
+        "living": 317,
+        "counts": [
+          33,
+          108,
+          68,
+          108,
+          0
+        ]
+      },
+      {
+        "seed": 44,
+        "target": "Exchange",
+        "living": 298,
+        "counts": [
+          31,
+          0,
+          47,
+          181,
+          39
+        ]
+      },
+      {
+        "seed": 44,
+        "target": "Transport",
+        "living": 212,
+        "counts": [
+          20,
+          66,
+          0,
+          74,
+          52
+        ]
+      },
+      {
+        "seed": 44,
+        "target": "Digestion",
+        "living": 304,
+        "counts": [
+          30,
+          157,
+          91,
+          0,
+          26
+        ]
+      },
+      {
+        "seed": 44,
+        "target": "Support",
+        "living": 310,
+        "counts": [
+          24,
+          97,
+          63,
+          126,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Organizer removal changes transport differentiation",
+    "observed": [
+      {
+        "seed": 42,
+        "baseline": 49,
+        "signalDisabled": 0
+      },
+      {
+        "seed": 43,
+        "baseline": 41,
+        "signalDisabled": 0
+      },
+      {
+        "seed": 44,
+        "baseline": 22,
+        "signalDisabled": 0
+      }
+    ]
+  },
+  {
+    "name": "Oxygen availability constrains actual proliferation; no oxygen cannot be synthesized by expression",
+    "observed": {
+      "normal": 278,
+      "hypoxia": 73,
+      "anoxia": 0
+    }
+  },
+  {
+    "name": "Local lesion removes exactly the selected material and cannot reseed an extinct lattice",
+    "observed": {
+      "ablated": 8,
+      "before": 170,
+      "after": 162,
+      "recovered": 262
+    }
+  }
+]
