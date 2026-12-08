@@ -1,3 +1,40 @@
+# Earth: Rogue Origins — Diploid Evolution (v9)
+
+## Launch and reproduce
+
+Extract the complete `Diploid-Evolution-Offline` package. Double-click `Launch Earth.cmd` or open `index.html` in Chrome/Edge. Keep the `runtime` folder beside the page. This edition needs no internet, installation, or local server. The native ChatGPT preview is not the target. Rebuild using `python build_offline.py` from this source directory with local `data.json`. Run `node test.cjs`, `node compare-diploid.cjs` and `python test_offline.py` (Playwright and Chromium). The managed browser blocked direct file navigation; the fallback executed the exact packaged CSS and scripts inline. It did not test the Windows CMD launcher itself. `build.py` remains an optional standalone HTML generator; the offline package is the tested distribution. The data bundle (SHA-256 `e29c16b1e3501f1f3caf5dc7ae98b43ed22b93cba6d43fa9a9dc7c522256723e`) and rendered assets are not redistributed on public Git pending license review. Prior checkpoints are rejected because genotype keys and the reproduction ledger changed. Reseed in v9. Historical experiments require their matching release checkout; v8 baseline commit `13bab11691a64ecf46ab9aca0b942767a064892b`.
+
+## Model
+
+- One homologous chromosome pair, eight linked biallelic loci, two per trait. Unordered phased pairs of 256 haplotypes give 32,896 unique genotype codes; swapping homologs does not create a new genotype. The first 16 IDs preserve the homozygous phenotype extremes of v8, but full checkpoints are incompatible.
+- Two distinct surviving adults of the same design, cell and stratum contribute gametes. A partner is sampled by adult abundance, excluding the initiating individual, not other identical-genotype adults. No compatible second adult means no birth. Sex roles are implicit in the recruitment model; no individual sexes, mating behaviors, explicit pedigrees, selfing, sex chromosomes, or hybridization are modeled. No mature organism is duplicated by local observation.
+- Each gamete samples a parental homolog and has an experimental 25% probability of one uniformly positioned crossover between adjacent loci. Recombination metrics count gametes distinct from both parental haplotypes, not all attempted crossover events. Each offspring has a 1% chance of one random allele flip. Seeded randomness is checkpointed. See OpenStax Biology 2e [Meiosis](https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis), [Inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance). These are mechanism references, not measured rates or genetic maps.
+- Additive derived-allele dosage ranges from zero to four per trait. Thermal offset multiplier = dosage/2 - 1. Respiratory and transport capacity each = 1 + 0.075 × dosage; assimilation = 1 + 0.0375 × dosage, subject to the existing cap. Maintenance multiplier = 1 + 0.03 × respiratory dosage + 0.03 × transport dosage + 0.02 × assimilation dosage. Five genetic dosage levels per trait, not continuous allelic variation or a molecular developmental model. All numerical effects are scenario priors. Population accounting, local observation, life-stage transitions, migration, functional organs and demand-capped resource allocation retain the new genotype.
+- UI reports derived allele frequencies per locus using two copies per individual, heterozygosity, mean trait modifiers, genotype richness, sexual recruitment, recombinant gametes and blocked recruitment. Local inspector displays both chromosome sequences. Sparse cohorts avoid allocating all possible genotypes to every design and habitat. Catalog and artwork unchanged; anatomical evolution, regulatory networks, speciation and geological evolution are not yet implemented.
+
+## Verification and experiments
+
+43 engine checks passed: 33 retained regression checks plus 10 genetics/selection checks. All 32,896 codes round-trip uniquely. 20,000 F2 offspring with mutation and recombination disabled gave 4,950 baseline homozygotes, 10,062 heterozygotes and 4,988 derived homozygotes. 20,000 gamete trials gave 4,987 recombinants from fully heterozygous parents; 20,000 mutation trials yielded 209 offspring with exactly one flipped allele. Of 100 geographically isolated adults, 49 recruitment attempts were blocked and none reproduced. The integrated 2,000-adult mixed genotype test generated 2,477 sexual births, 613 recombinant gametes and 33 mutations, with 74 represented genotypes. Browser interaction checks passed using the exact packaged runtime loaded with set_content: 1,104 designs, 1,000,000 founders, day-30 population 676,688 after five introductions, local observation, chromosome inspection, newborn stage observation and checkpoint round trip; zero uncaught errors. File navigation and Windows launch remain unverified.
+
+`compare-diploid.cjs`: 12 experiments (3 seeds × 2 oxygen overrides × 2 sampled areas), 2,000 quail-inspired adults per experiment (500 baseline homozygotes, 1,000 heterozygotes, 500 enhanced homozygotes), no guild predation, 180 days, initial derived respiratory allele frequency 50%. Results are unweighted seed means of per-run adult frequencies and whole-population counts:
+
+| Oxygen (kPa) | Sampled area (ha) | Adult respiratory allele frequency | Living individuals |
+|---:|---:|---:|---:|
+| 5 | 100 | 53.782% | 1,800 |
+| 5 | 1 | 52.399% | 244 |
+| 21 | 100 | 50.012% | 6,305 |
+| 21 | 1 | 48.569% | 346 |
+
+All 84 checkpoints are retained in `diploid-comparison.json`. Largest absolute energy residual in this comparison: 0.00031900406 MJ. Abundant-resource hypoxia favors respiratory alleles, whereas normoxic scarcity penalizes their modeled maintenance costs. These are simulated scenarios, not empirical quail survival predictions. No full-million multi-seed deep-time benchmark was run.
+
+## Next phase
+
+Regulatory genetics (bounded GRN with independently testable activation and inhibition), then developmental morphogenesis linking expression to tissues/organ geometry, anatomical evolution, reproductive compatibility and speciation. Continue empirical environment calibration in parallel. No claim of emergent anatomical structures from this genetic model alone.
+
+---
+
+## Previous release documentation (historical)
+
 # Earth: Rogue Origins — Heritable Anatomy (v8)
 
 This release continues Refined Lateral Anatomy, preserving the original 1,104 body designs, sprites, data and ecosystem features. It is a browser research runtime, not a Unity port.
