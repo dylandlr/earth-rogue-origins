@@ -1,3 +1,5 @@
+// Historical v8 experiment: use the v8 release checkout.
+if(require('./genetics.js').COUNT!==16)throw Error('v8 experiment: check out the v8 engine, or run compare-diploid.cjs for v9');
 const assert=require('node:assert/strict'),fs=require('node:fs'),A=require('./worldgen.js'),C=require('./coupled-adapter.js'),E=require('./vertical-engine.js'),G=require('./coupled-world.js');
 const payload=JSON.parse(fs.readFileSync(__dirname+'/data.json','utf8')),catalog=payload.catalog,v=payload.vertical;
 const originals=catalog.map(d=>{const land=d.affinity.some(i=>i<=2),fly=/fliers|Glasswing insects/.test(d.family),med=land||fly?'air':'water';return {id:d.id,scientific:d.scientific,translation:d.translation,legacy:true,family:d.family,kind:'original',metrics:{body_length_m:.3},habitat:{medium:med,mode:fly?'fly':land?'ground':d.movement==='settled'?'bottom':'swim',minDepth:0,maxDepth:med==='water'?200:0,preferredDepth:35,maxAGL:fly?800:0,preferredAGL:fly?65:0,marineFlight:false,diet:d.diet.join(' '),speed_m_s:fly?6:land?2:.8,vertical_m_s:fly?1:land?0:.3}};});for(const p of v.plans)p.referenceName=v.anchors[p.anchor].name;
