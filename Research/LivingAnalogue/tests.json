@@ -77,22 +77,22 @@
     "name": "Monthly planetary evolution shares the exact resource ledger",
     "observed": {
       "day": 30,
-      "total": 676486,
-      "births": 45924,
-      "deaths": 369443,
+      "total": 676530,
+      "births": 45977,
+      "deaths": 369452,
       "foodConsumed": 4010053.844569145,
-      "verticalMoves": 6998,
-      "migrations": 6109,
+      "verticalMoves": 6960,
+      "migrations": 6068,
       "sunk": 491914.69649201503,
-      "resourceError": -4.507601261138916e-7
+      "resourceError": -4.023313522338867e-7
     }
   },
   {
     "name": "Checkpoint resume deterministic with climate intervention",
     "observed": {
       "day": 60,
-      "total": 508809,
-      "resourceError": 0.0000013783574104309082
+      "total": 509188,
+      "resourceError": 0.0000012293457984924316
     }
   },
   {
@@ -117,10 +117,10 @@
   {
     "name": "Mortality ledger reconciles and incompatible ecology checkpoint is rejected",
     "observed": {
-      "natural": 42468,
-      "physiology": 139505,
-      "starvation": 358915,
-      "predation": 43993,
+      "natural": 42419,
+      "physiology": 139607,
+      "starvation": 358665,
+      "predation": 43957,
       "local": 1
     }
   },
@@ -141,22 +141,22 @@
   {
     "name": "Births require available food energy and body mass ledger reconciles",
     "observed": {
-      "observed": 20512168.465244833,
-      "expected": 20512168.465245213,
-      "error": -3.7997961044311523e-7,
-      "bodyError": 1.4435499906539917e-7,
-      "bodyMJ": 2561568.931268626,
-      "stockMJ": 17950599.53397621,
-      "sinkMJ": 11105746.708694097,
-      "digestionError": 1.0896474123001099e-7,
-      "biomassKg": 512313.7862537252
+      "observed": 20509434.775107615,
+      "expected": 20509434.775107935,
+      "error": -3.203749656677246e-7,
+      "bodyError": 6.239861249923706e-8,
+      "bodyMJ": 2555980.20390022,
+      "stockMJ": 17953454.571207397,
+      "sinkMJ": 11108480.398831377,
+      "digestionError": 5.727633833885193e-8,
+      "biomassKg": 511196.040780044
     }
   },
   {
     "name": "Local MJ consumption transfers exactly once into the planetary energy ledger",
     "observed": {
       "consumedMJ": 0.000002744607627391815,
-      "energyResidualMJ": -3.8370490074157715e-7
+      "energyResidualMJ": -3.203749656677246e-7
     }
   },
   {
@@ -205,15 +205,15 @@
   {
     "name": "Local observation preserves inherited genotype and uses planetary physiology",
     "observed": {
-      "variant": 1,
-      "fit": 0.9729330059315506
+      "variant": 0,
+      "fit": 0.9730129129441004
     }
   },
   {
     "name": "Physiological mortality attribution reconciles; time-scaled hazard composes",
     "observed": {
-      "temperature": 138926,
-      "oxygen": 579,
+      "temperature": 139037,
+      "oxygen": 570,
       "pressure": 0,
       "other": 0,
       "monthlyHazard": 0.168
@@ -333,6 +333,74 @@
       "assimilatedMJ": 0.00004252552231365447,
       "wasteMJ": 0.000011994378088466643,
       "energyResidualMJ": 1.862645149230957e-9
+    }
+  },
+  {
+    "name": "All sixteen genotypes preserve thermal bit and independently modify organ function",
+    "observed": {
+      "states": 16,
+      "hypoxiaBaseline": 0.4821428571428572,
+      "hypoxiaEnhanced": 0.6267857142857144,
+      "maxMaintenance": 1.3200000000000003
+    }
+  },
+  {
+    "name": "Mutation conserves offspring counts and flips exactly one locus",
+    "observed": true
+  },
+  {
+    "name": "Mutant cohorts survive observation and save/restore without genotype aliasing",
+    "observed": {
+      "tracked": 16,
+      "alleles": [
+        8,
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  {
+    "name": "New organ variants emerge from baseline founders and persist in population ledger",
+    "observed": {
+      "energyResidual": -0.00013065338134765625,
+      "mutations": 26,
+      "variants": 5,
+      "counts": [
+        4196,
+        6,
+        5,
+        0,
+        6,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "Scarce food allocation caps claims and does not reward higher maintenance alone",
+    "observed": {
+      "scarce": {
+        "lambda": 0.5,
+        "used": 100
+      },
+      "abundant": {
+        "lambda": 1.32,
+        "used": 212
+      },
+      "nearFull": {
+        "lambda": 1.07,
+        "used": 207
+      }
     }
   }
 ]
